@@ -1,0 +1,4 @@
+claim_id,claim_title,positive_cases,positive_successes,positive_wilson_low,positive_wilson_high,negative_witnesses,status
+dm-c1-contract-dag-admissibility,C1 contract DAG admissibility,40,40,0.9124,1.0,280,supported
+dm-c2-memory-provenance,C2 memory and provenance,45,45,0.9213,1.0,180,supported
+dm-c3-assurance-boundary,C3 assurance boundary,15,15,0.7961,1.0,120,supported

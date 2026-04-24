@@ -1,0 +1,9 @@
+symbol,meaning,domain_or_regime
+G_b,Finite active branch workflow DAG,Finite directed acyclic graph
+X_v,Typed artifact input domain for node v,Typed artifact space
+Y_v,Typed artifact output codomain for node v,Typed artifact space
+alpha_uv,Adapter from predecessor output to successor input,Declared typed map
+beta_v,Aggregator over adapted predecessor outputs,Typed admissible aggregator
+L,Global append-only provenance ledger,Discrete-time execution trace
+W_b,Branch-local working memory,Active branch only
+P_typed,Restricted positive property class,Typed admissibility only

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "contract_core_validation",
+  "output_dir": "experiments/contract_core_validation",
+  "reports_dir": "experiments/reports",
+  "audit_suite_dir": "experiments/data/typed_workflow_audit_suite_v1",
+  "seeds": [11, 23, 37, 53, 71],
+  "claims": [
+    "dm-c1-contract-dag-admissibility",
+    "dm-c2-memory-provenance",
+    "dm-c3-assurance-boundary"
+  ],
+  "quarks_root": "resources/codebases/quarks-e2c886f43f88/quarks",
+  "sympy_blueprint_path": "phase_outputs/SYMPY.md",
+  "research_trace_path": "phase_outputs/research_trace.json"
+}

@@ -1,0 +1,17 @@
+{
+  "suite_id": "typed_workflow_audit_suite_v1",
+  "stage": "full",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "counts": {
+    "contract_cases": 320,
+    "memory_cases": 225,
+    "assurance_cases": 135,
+    "stress_cases": 25
+  }
+}

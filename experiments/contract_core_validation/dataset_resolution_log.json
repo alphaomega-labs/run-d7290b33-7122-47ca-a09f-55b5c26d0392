@@ -1,0 +1,61 @@
+{
+  "status": "materialized",
+  "datasets": [
+    {
+      "alias": "quarks_contract_schema_corpus",
+      "resolution": "resolved_real",
+      "local_path": "/app/outputs/runs/5f2aad43-e88b-4394-bb18-eacad7893d55/workspace/resources/codebases/quarks-e2c886f43f88/quarks",
+      "files": {
+        "manifest": {
+          "path": "resources/codebases/manifest.json",
+          "sha256": "f87d48eb36988a109e890c41cb3879016db259b86133c4a36617742b1dfbd277"
+        },
+        "readme": {
+          "path": "resources/codebases/quarks-e2c886f43f88/quarks/README.md",
+          "sha256": "be3ca9346e8cc78a6500c03acf5b8f391850c3dab0b4a3649c008155940cce03"
+        },
+        "requirements": {
+          "path": "resources/codebases/quarks-e2c886f43f88/quarks/requirements.md",
+          "sha256": "46271e161e431f7d668c8192a053d26650081dc766e6188cf21f62842e0dc266"
+        },
+        "registry": {
+          "path": "resources/codebases/quarks-e2c886f43f88/quarks/backend/src/quarks/contracts/registry.py",
+          "sha256": "c2fdd3ecbe695c128b7a121ff841e2cc89751518bf04519a4be62d09d6dcca7b"
+        },
+        "metadata": {
+          "path": "resources/codebases/quarks-e2c886f43f88/quarks/configs/research_profiles/base/phases/experiment_design/metadata.yaml",
+          "sha256": "ea857751e6aa93429368b84b2c99d3474d4e02e41cecf6bd6ededa8cff8f3450"
+        }
+      }
+    },
+    {
+      "alias": "contract_theorem_corpus",
+      "resolution": "resolved_real",
+      "local_path": "knowledge/source_index.json",
+      "source_path": "knowledge/refs.jsonl"
+    },
+    {
+      "alias": "typed_workflow_audit_suite_v1",
+      "resolution": "materialized",
+      "local_path": "experiments/data/typed_workflow_audit_suite_v1",
+      "manifest": {
+        "suite_id": "typed_workflow_audit_suite_v1",
+        "stage": "full",
+        "seeds": [
+          11,
+          23,
+          37,
+          53,
+          71
+        ],
+        "counts": {
+          "contract_cases": 320,
+          "memory_cases": 225,
+          "assurance_cases": 135,
+          "stress_cases": 25
+        }
+      }
+    }
+  ],
+  "retrieved_at": "2026-04-24T01:49:44.330549+00:00"
+}

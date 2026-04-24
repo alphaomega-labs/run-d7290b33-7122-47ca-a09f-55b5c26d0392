@@ -1,0 +1,21 @@
+{
+  "artifacts": [],
+  "code": [
+    "code/run_experiments.py",
+    "code/method.py",
+    "code/quarks_contracts.py",
+    "code/quarks_registry_overlay.py",
+    "code/checks.py",
+    "code/theorem_audit.py",
+    "code/build_report.py"
+  ],
+  "experiments": "experiments",
+  "knowledge": "knowledge",
+  "latex_sources": "paper/main.tex",
+  "paper_data": "paper/data",
+  "paper_figures": "paper/figures",
+  "paper_pdf": "paper/main.pdf",
+  "paper_tables": "paper/tables",
+  "paper_thumbnail": "paper/thumbnail.png",
+  "sources": "sources/sources.json"
+}

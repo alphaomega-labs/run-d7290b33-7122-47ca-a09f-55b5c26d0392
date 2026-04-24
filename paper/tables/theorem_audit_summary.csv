@@ -1,0 +1,4 @@
+claim,positive_cases,positive_passes,wilson_low,wilson_high,negative_witnesses,status
+Contract composition,40,40,0.9124,1.0,280,supported
+Memory discipline,45,45,0.9213,1.0,180,supported
+Assurance boundary,15,15,0.7961,1.0,120,supported

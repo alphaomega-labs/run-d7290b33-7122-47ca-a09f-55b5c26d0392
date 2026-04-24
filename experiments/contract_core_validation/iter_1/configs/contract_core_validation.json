@@ -1,0 +1,20 @@
+{
+  "experiment_id": "contract_core_validation_iter_1",
+  "config_path": "experiments/contract_core_validation/iter_1/configs/contract_core_validation.json",
+  "output_dir": "experiments/contract_core_validation/iter_1",
+  "reports_dir": "experiments/reports/iter_1",
+  "audit_suite_dir": "experiments/data/typed_workflow_audit_suite_v1/iter_1",
+  "figures_dir": "paper/figures/iter_1",
+  "tables_dir": "paper/tables/iter_1",
+  "data_dir": "paper/data/iter_1",
+  "appendix_dir": "paper/appendix/iter_1",
+  "seeds": [11, 23, 37, 53, 71],
+  "claims": [
+    "dm-c1-contract-dag-admissibility",
+    "dm-c2-memory-provenance",
+    "dm-c3-assurance-boundary"
+  ],
+  "quarks_root": "resources/codebases/quarks-e2c886f43f88/quarks",
+  "sympy_blueprint_path": "phase_outputs/SYMPY.md",
+  "research_trace_path": "phase_outputs/research_trace.json"
+}

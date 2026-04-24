@@ -1,0 +1,4502 @@
+[
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 11,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 23,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 37,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 53,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 1,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 2,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 2,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 3,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "branch_local_append_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "branch_local_append_only"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "minimal non-merge trace",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "shared_mutable",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "shared_mutable"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "shared_mutable witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "ledger_only",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "ledger_only"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "ledger_only witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "merge_enabled",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "merge_enabled"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "merge_enabled witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c2-memory-provenance",
+    "experiment_id": "exp-proof-branch-memory",
+    "seed": 71,
+    "regime": "stale_replay",
+    "parameters": {
+      "branch_count": 4,
+      "branch_depth": 5,
+      "memory_regime": "stale_replay"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "stale_replay witness",
+    "expected_outcome": "counterexample"
+  }
+]

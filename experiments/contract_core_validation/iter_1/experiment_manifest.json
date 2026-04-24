@@ -1,0 +1,60 @@
+{
+  "acquisition_budget_used_sec": 3,
+  "acquisition_status": "materialized",
+  "code_paths": [
+    "experiments/run_experiments.py",
+    "experiments/src/contract_core/method.py",
+    "experiments/src/contract_core/data_or_env_adapter/quarks_contracts.py",
+    "experiments/src/contract_core/external_repo_patch/quarks_registry_overlay.py",
+    "experiments/src/contract_core/symbolic_audit/checks.py",
+    "experiments/src/contract_core/analysis/theorem_audit.py",
+    "experiments/src/contract_core/reporting/build_report.py"
+  ],
+  "config_paths": [
+    "experiments/contract_core_validation/iter_1/configs/contract_core_validation.json"
+  ],
+  "dataset_resolution_log_path": "experiments/contract_core_validation/iter_1/dataset_resolution_log.json",
+  "entrypoint_path": "experiments/run_experiments.py",
+  "excluded_roots": [
+    ".codex",
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "node_modules"
+  ],
+  "experiment_manifest_path": "experiments/contract_core_validation/iter_1/experiment_manifest.json",
+  "lint_commands": [
+    "PYTHONPATH=experiments/src experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/contract_core/method.py experiments/src/contract_core/data_or_env_adapter/quarks_contracts.py experiments/src/contract_core/external_repo_patch/quarks_registry_overlay.py experiments/src/contract_core/symbolic_audit/checks.py experiments/src/contract_core/analysis/theorem_audit.py experiments/src/contract_core/reporting/build_report.py experiments/tests/test_contract_core_preflight.py"
+  ],
+  "output_dir": "experiments/contract_core_validation/iter_1",
+  "package_root": "experiments/src/contract_core",
+  "preflight_commands": [
+    "PYTHONPATH=experiments/src experiments/.venv/bin/python experiments/run_experiments.py --stage smoke --config experiments/contract_core_validation/iter_1/configs/contract_core_validation.json"
+  ],
+  "preflight_report_path": "experiments/contract_core_validation/iter_1/preflight_report.json",
+  "readme_path": "experiments/contract_core_validation/iter_1/README.md",
+  "report_paths": [
+    "experiments/contract_core_validation/iter_1/dataset_resolution_log.json",
+    "experiments/contract_core_validation/iter_1/experiment_manifest.json",
+    "experiments/contract_core_validation/iter_1/preflight_report.json",
+    "experiments/contract_core_validation/iter_1/results_summary.json",
+    "experiments/contract_core_validation/iter_1/visual_qa.json",
+    "experiments/reports/iter_1/contract_core_symbolic_audit.md"
+  ],
+  "results_summary_path": "experiments/contract_core_validation/iter_1/results_summary.json",
+  "run_commands": [
+    "PYTHONPATH=experiments/src experiments/.venv/bin/python experiments/run_experiments.py --stage smoke --config experiments/contract_core_validation/iter_1/configs/contract_core_validation.json",
+    "PYTHONPATH=experiments/src experiments/.venv/bin/python experiments/run_experiments.py --stage full --config experiments/contract_core_validation/iter_1/configs/contract_core_validation.json"
+  ],
+  "support_artifact_paths": [],
+  "test_commands": [
+    "PYTHONPATH=experiments/src experiments/.venv/bin/python -m pytest experiments/tests/test_contract_core_preflight.py"
+  ],
+  "test_paths": [
+    "experiments/tests/test_contract_core_preflight.py"
+  ]
+}

@@ -1,0 +1,2702 @@
+[
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 11,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 23,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 37,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 53,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 2,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 3,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "typed:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "typed",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": true,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": true,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "repaired typed-property positive case",
+    "expected_outcome": "support"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "provenance:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "provenance",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": true,
+    "typed_property_holds": false,
+    "provenance_ok": true,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_type",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_type"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": false,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  },
+  {
+    "claim_id": "dm-c3-assurance-boundary",
+    "experiment_id": "exp-proof-assurance-boundary",
+    "seed": 71,
+    "regime": "semantic:local_plus_adapter_plus_memory",
+    "parameters": {
+      "graph_size": 4,
+      "property_class": "semantic",
+      "validator_coverage": "local_plus_adapter_plus_memory"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": true,
+    "ledger_monotone": true,
+    "witness": "two-node local-pass/global-fail witness",
+    "expected_outcome": "counterexample"
+  }
+]

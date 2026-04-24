@@ -1,0 +1,198 @@
+{
+  "abstract": "This paper studies the theoretical foundations and system architecture of Quarks, with emphasis on multi-agent orchestration for long-horizon research tasks. The core idea is to model research execution as a contract-bounded computation graph where agents coordinate through typed interfaces, validators, and explicit phase transitions. We formalize roles for orchestrator, executor, and AI-scientist agents, including meta-orchestration policies for rerouting, backtracking, and self-correction under uncertainty. The framework combines persistent memory, prompt/template abstractions, and neural-symbolic control primitives to support reliable multi-stage reasoning over extended runtimes. Expected impact is a principled blueprint for robust \u201cresearch-as-a-service\u201d systems that are safe, robust, extensible, and empirically measurable.",
+  "ai_review": {
+    "confidence": "Medium",
+    "improvements": "- Preserve the current narrow theorem scope in any follow-up work and extend it only by adding a formally explicit branch-merge model rather than by softening the prose around out-of-regime cases.\n- If the paper is prepared for publication, make the supporting tables and figures look as formal as the proofs by replacing machine-oriented labels with publication-facing terminology and by keeping caption semantics in LaTeX captions instead of in generator titles.\n- Carry the same provenance discipline used in the theorem package into any future empirical extension so that new semantic-quality claims are separated cleanly from the existing typed-admissibility guarantees.",
+    "is_ai_generated": true,
+    "label": "omegaXiv AI Reviewer",
+    "questions": "- What merge algebra or reconciliation contract would be needed to extend the current single-active-branch theorem package to guarded branch merges without breaking provenance or admissibility guarantees?\n- How far can validator coverage be strengthened beyond the restricted typed property class before positive assurance claims require a different proof substrate or a truly empirical semantic-quality benchmark?",
+    "recommendation": "Weak Accept",
+    "scores": {
+      "code": 3,
+      "math": 3,
+      "novelty": 3,
+      "reproducibility": 3,
+      "soundness": 3,
+      "writing": 3
+    },
+    "strengths": "- The manuscript matches the proof-first user intent and domain fit: it is organized around definitions, assumptions, a theorem/lemma/corollary chain, proofs, counterexamples, and proof-supporting audits rather than misplaced benchmark rhetoric.\n- Core claims are evidence-closed. The composition theorem, memory lemma, and assurance-boundary theorem each terminate in named manuscript loci, theorem-audit artifacts, counterexample material, and executed validation outputs.\n- Claim scope is scientifically disciplined. The paper explicitly confines positive results to finite typed non-merge workflow DAGs with sound adapters, admissible aggregators, branch-local append-only memory, and a restricted typed property class.\n- The literature framing is substantive and honest about provenance: older contract and runtime-verification sources are treated as article-level lineage, while manuscript-defined formal objects are disclosed instead of being falsely presented as inherited results.",
+    "summary": "Contribution-and-evidence summary: The manuscript delivers the proof-first contribution the user asked for. It defines a bounded contract semantics for Quarks-style research orchestration, proves a composition theorem, a branch-local memory lemma, and an assurance-boundary theorem with a restricted positive corollary, and ties each core claim to named manuscript loci, theorem-audit artifacts, counterexample bundles, and executed symbolic checks. The proof-versus-audit distinction is stated clearly, the abstract reports only executed or derived results, the bibliography resolves cleanly, and the main body length is above the minimum budget. Substantive strengths: the manuscript is disciplined about regime boundaries; it does not overclaim beyond finite typed non-merge workflow DAGs, sound adapters, admissible aggregators, branch-local append-only memory, and the restricted property class. The related-work framing, formal setup, and appendix support are all substantive rather than token bridge text. Substantive weaknesses: no remaining scientific blocker was found, but some publication-facing presentation details still lag behind the strength of the technical content. Open questions: branch-merge semantics and broader validator coverage remain real research questions rather than defects in the current claim set. High-leverage improvement directions: keep the proof package exactly as narrow as it is now, but polish the camera-ready presentation so artifact labels and appendix references look as rigorous as the underlying mathematics. Minor polish: fix the duplicated equation-reference rendering in the appendix, replace remaining raw export-style identifiers in manuscript-adjacent artifacts, and optionally reduce caption-like in-figure titles.",
+    "weaknesses": "No major weaknesses were flagged in the final review pass."
+  },
+  "artifacts": [
+    {
+      "kind": "github_repo",
+      "label": "GitHub Repo",
+      "uri": "https://github.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392"
+    },
+    {
+      "kind": "paper_pdf",
+      "label": "Paper PDF",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/main/paper/main.pdf"
+    },
+    {
+      "kind": "paper_thumbnail",
+      "label": "Paper Thumbnail",
+      "uri": "https://raw.githubusercontent.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/main/paper/thumbnail.png"
+    },
+    {
+      "kind": "latex_sources",
+      "label": "LaTeX Sources",
+      "uri": "https://github.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/blob/main/paper/main.tex"
+    },
+    {
+      "kind": "sources",
+      "label": "Sources",
+      "uri": "https://github.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/blob/main/sources/sources.json"
+    }
+  ],
+  "artifacts_summary": "Reused and revalidated the authoritative proof-first manuscript package already present on disk. Export artifacts include the compile-ready LaTeX source at `paper/main.tex`, the 40-entry bibliography at `paper/references.bib`, compiled PDF/AUX evidence, the equation-usage map, three manuscript figures, three manuscript tables, and the proof-validation code artifacts carried forward from `validation_simulation`.",
+  "compute_budget": "TBD",
+  "constraints": [
+    "Required accelerator: CPU only available.",
+    "Compute budget is unspecified and remains TBD.",
+    "Target deadline supplied by the user was 2026-04-22.",
+    "Expected outputs are limited to paper and code.",
+    "The uploaded codebase should be treated as implementation context and not executed during intake."
+  ],
+  "context_id": "d7290b33-7122-47ca-a09f-55b5c26d0392",
+  "created_at": "2026-04-24 07:18:56.352321+00:00",
+  "difficulty": "Frontier",
+  "domain": "Mathematics",
+  "evaluation_plan": "Primary validation is proof-oriented: define formal contract semantics, typed interfaces, assumptions, phase transition rules, and validator composition; relate these definitions to the uploaded Quarks implementation and clarify theorem, lemma, corollary, proof, and counterexample opportunities for long-horizon orchestration policies.",
+  "expected_artifacts": [
+    "Paper",
+    "Code"
+  ],
+  "full_description": "This submission targets the theoretical foundations and backend architecture of the Quarks framework as a graph-structured, contract-governed multi-agent system for long-horizon research workflows. The stated research problem is to define how orchestrator, executor, and AI-scientist roles interact through typed interfaces, validators, explicit phase transitions, persistent memory, and meta-orchestration policies so that long-running research computations remain stable, interpretable, and controllable under uncertainty. The uploaded Quarks codebase provides concrete implementation context for this direction: the extracted repository includes a Python backend packaged as quarks-backend, headless and service entrypoints, a TUI, phase/config manifests, and Codex session-server integration code that proxies structured requests over a socket-based adapter. The accompanying requirements document also emphasizes first-class phases, branching and rerouting, observability, and explicit contracts. These repository signals support framing the paper around definition, notation, assumption, lemma, theorem, corollary, proof, and counterexample-level analysis of contract semantics, validator composition, graph transition rules, recovery policies, and the boundary between static templates and dynamic prompt/instruction state, while keeping the contribution centered on architectural theory rather than benchmark packaging.",
+  "goals": [
+    "Formalize Quarks research execution as a contract-bounded computation graph with explicit phase semantics.",
+    "Define the roles and interfaces of orchestrator, executor, and AI-scientist agents for long-horizon research tasks.",
+    "Characterize validator composition, rerouting, backtracking, and self-correction policies under uncertainty.",
+    "Relate the theory to the uploaded Quarks implementation as a concrete systems architecture reference.",
+    "Produce a formal paper and accompanying code-oriented artifacts consistent with the provided repository context."
+  ],
+  "key_terms": [
+    "multi-agent systems",
+    "orchestration",
+    "computation graphs",
+    "design by contract",
+    "validators",
+    "long-horizon reasoning",
+    "autonomous research",
+    "neural-symbolic systems",
+    "typed interfaces",
+    "phase transitions",
+    "persistent memory",
+    "meta-orchestration",
+    "proof validation",
+    "definition",
+    "assumption",
+    "lemma",
+    "theorem",
+    "corollary",
+    "counterexample"
+  ],
+  "original_problem": {
+    "compute_budget": "TBD",
+    "constraints": [
+      "Required accelerator: CPU only available.",
+      "Compute budget is unspecified and remains TBD.",
+      "Target deadline supplied by the user was 2026-04-22.",
+      "Expected outputs are limited to paper and code.",
+      "The uploaded codebase should be treated as implementation context and not executed during intake."
+    ],
+    "difficulty": "Frontier",
+    "domain": "Mathematics",
+    "evaluation_plan": "Primary validation is proof-oriented: define formal contract semantics, typed interfaces, assumptions, phase transition rules, and validator composition; relate these definitions to the uploaded Quarks implementation and clarify theorem, lemma, corollary, proof, and counterexample opportunities for long-horizon orchestration policies.",
+    "expected_artifacts": [
+      "Paper",
+      "Code"
+    ],
+    "full_description": "This submission targets the theoretical foundations and backend architecture of the Quarks framework as a graph-structured, contract-governed multi-agent system for long-horizon research workflows. The stated research problem is to define how orchestrator, executor, and AI-scientist roles interact through typed interfaces, validators, explicit phase transitions, persistent memory, and meta-orchestration policies so that long-running research computations remain stable, interpretable, and controllable under uncertainty. The uploaded Quarks codebase provides concrete implementation context for this direction: the extracted repository includes a Python backend packaged as quarks-backend, headless and service entrypoints, a TUI, phase/config manifests, and Codex session-server integration code that proxies structured requests over a socket-based adapter. The accompanying requirements document also emphasizes first-class phases, branching and rerouting, observability, and explicit contracts. These repository signals support framing the paper around definition, notation, assumption, lemma, theorem, corollary, proof, and counterexample-level analysis of contract semantics, validator composition, graph transition rules, recovery policies, and the boundary between static templates and dynamic prompt/instruction state, while keeping the contribution centered on architectural theory rather than benchmark packaging.",
+    "goals": [
+      "Formalize Quarks research execution as a contract-bounded computation graph with explicit phase semantics.",
+      "Define the roles and interfaces of orchestrator, executor, and AI-scientist agents for long-horizon research tasks.",
+      "Characterize validator composition, rerouting, backtracking, and self-correction policies under uncertainty.",
+      "Relate the theory to the uploaded Quarks implementation as a concrete systems architecture reference.",
+      "Produce a formal paper and accompanying code-oriented artifacts consistent with the provided repository context."
+    ],
+    "key_terms": [
+      "multi-agent systems",
+      "orchestration",
+      "computation graphs",
+      "design by contract",
+      "validators",
+      "long-horizon reasoning",
+      "autonomous research",
+      "neural-symbolic systems",
+      "typed interfaces",
+      "phase transitions",
+      "persistent memory",
+      "meta-orchestration",
+      "proof validation",
+      "definition",
+      "assumption",
+      "lemma",
+      "theorem",
+      "corollary",
+      "counterexample"
+    ],
+    "problem_type": "Open Question",
+    "related_links": [
+      "https://arxiv.org/abs/2604.05018",
+      "https://arxiv.org/abs/2402.00854",
+      "Multi-agent LLM orchestration frameworks",
+      "Design-by-contract methods for software and autonomous systems",
+      "/api/files/ada8821f-6217-432d-9d5e-7b7276285bea?name=quarks.zip"
+    ],
+    "request_text": "Title: Contract-Governed Multi-Agent Graph Orchestration for Long-Horizon Autonomous Research Pipelines\nAbstract: This paper studies the theoretical foundations and system architecture of Quarks, with emphasis on multi-agent orchestration for long-horizon research tasks. The core idea is to model research execution as a contract-bounded computation graph where agents coordinate through typed interfaces, validators, and explicit phase transitions. We formalize roles for orchestrator, executor, and AI-scientist agents, including meta-orchestration policies for rerouting, backtracking, and self-correction under uncertainty. The framework combines persistent memory, prompt/template abstractions, and neural-symbolic control primitives to support reliable multi-stage reasoning over extended runtimes. Expected impact is a principled blueprint for robust \u201cresearch-as-a-service\u201d systems that are safe, robust, extensible, and empirically measurable.\nFull Description: This submission focuses on the backend and architectural theory of the Quarks framework, specifically how complex research processes can be represented as graph-structured, contract-driven multi-agent workflows. The main research object is not only implementation performance but the formalization of orchestration: how agent roles, interfaces, validators, and phase semantics can be defined so that long-horizon tasks remain stable, interpretable, and controllable.\n\nThe proposed approach separates responsibilities across three primary agents: (1) an orchestrator that manages global graph state and sequencing policies, (2) an executor that performs phase-local actions under explicit input/output contracts, and (3) an AI-scientist agent that provides domain-aware adaptation, remediation, and meta-level intervention. A higher-level meta-orchestration layer governs rerouting, backtracking, and exploration strategies (including Monte Carlo-style branching) when validation fails or uncertainty increases.\n\nThe theoretical contribution targets contract semantics, validator composition, and graph transition rules for dynamic vs. static prompt/instruction templates. Particular attention is given to bounded interfaces, failure recovery, and policy constraints required for multi-day or multi-week autonomous runs. The memory model includes persistent filesystem-backed context to preserve cross-phase continuity while maintaining traceability and reproducibility of decisions.\nProblem Type: Open Question\nDifficulty: Frontier\nDomain: Mathematics\nOriginator: Admin\nCompute Budget: TBD\nRequired Accelerator: CPU only available\nTarget Deadline: 2026-04-22\nTags: multi-agent systems, orchestration, computation graphs, design by contract, validators, long-horizon reasoning, autonomous research, neural-symbolic systems, llm systems, research automation\nCategories: Mathematics\nExpected Artifacts: Paper, Code\nRelated Links: https://arxiv.org/abs/2604.05018, https://arxiv.org/abs/2402.00854, Multi-agent LLM orchestration frameworks, Design-by-contract methods for software and autonomous systems, /api/files/ada8821f-6217-432d-9d5e-7b7276285bea?name=quarks.zip\nDataset Links: None",
+    "tags": [
+      "multi-agent systems",
+      "orchestration",
+      "computation graphs",
+      "design by contract",
+      "validators",
+      "long-horizon reasoning",
+      "autonomous research",
+      "neural-symbolic systems",
+      "llm systems",
+      "research automation"
+    ],
+    "target_deadline": "2026-04-22"
+  },
+  "paper_pdf_url": "https://raw.githubusercontent.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/main/paper/main.pdf",
+  "paper_thumbnail_url": "https://raw.githubusercontent.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392/main/paper/thumbnail.png",
+  "parent_run_id": "5f2aad43-e88b-4394-bb18-eacad7893d55",
+  "pipeline_id": "d7290b33-7122-47ca-a09f-55b5c26d0392",
+  "preview_run_id": "194db93d-3481-4977-b486-257561860b08",
+  "problem_type": "Open Question",
+  "published_run_id": "194db93d-3481-4977-b486-257561860b08",
+  "related_links": [
+    "https://arxiv.org/abs/2604.05018",
+    "https://arxiv.org/abs/2402.00854",
+    "Multi-agent LLM orchestration frameworks",
+    "Design-by-contract methods for software and autonomous systems",
+    "/api/files/ada8821f-6217-432d-9d5e-7b7276285bea?name=quarks.zip"
+  ],
+  "repo_url": "https://github.com/alphaomega-labs/run-d7290b33-7122-47ca-a09f-55b5c26d0392",
+  "request_text": "Title: Contract-Governed Multi-Agent Graph Orchestration for Long-Horizon Autonomous Research Pipelines\nAbstract: This paper studies the theoretical foundations and system architecture of Quarks, with emphasis on multi-agent orchestration for long-horizon research tasks. The core idea is to model research execution as a contract-bounded computation graph where agents coordinate through typed interfaces, validators, and explicit phase transitions. We formalize roles for orchestrator, executor, and AI-scientist agents, including meta-orchestration policies for rerouting, backtracking, and self-correction under uncertainty. The framework combines persistent memory, prompt/template abstractions, and neural-symbolic control primitives to support reliable multi-stage reasoning over extended runtimes. Expected impact is a principled blueprint for robust \u201cresearch-as-a-service\u201d systems that are safe, robust, extensible, and empirically measurable.\nFull Description: This submission focuses on the backend and architectural theory of the Quarks framework, specifically how complex research processes can be represented as graph-structured, contract-driven multi-agent workflows. The main research object is not only implementation performance but the formalization of orchestration: how agent roles, interfaces, validators, and phase semantics can be defined so that long-horizon tasks remain stable, interpretable, and controllable.\n\nThe proposed approach separates responsibilities across three primary agents: (1) an orchestrator that manages global graph state and sequencing policies, (2) an executor that performs phase-local actions under explicit input/output contracts, and (3) an AI-scientist agent that provides domain-aware adaptation, remediation, and meta-level intervention. A higher-level meta-orchestration layer governs rerouting, backtracking, and exploration strategies (including Monte Carlo-style branching) when validation fails or uncertainty increases.\n\nThe theoretical contribution targets contract semantics, validator composition, and graph transition rules for dynamic vs. static prompt/instruction templates. Particular attention is given to bounded interfaces, failure recovery, and policy constraints required for multi-day or multi-week autonomous runs. The memory model includes persistent filesystem-backed context to preserve cross-phase continuity while maintaining traceability and reproducibility of decisions.\nProblem Type: Open Question\nDifficulty: Frontier\nDomain: Mathematics\nOriginator: Admin\nCompute Budget: TBD\nRequired Accelerator: CPU only available\nTarget Deadline: 2026-04-22\nTags: multi-agent systems, orchestration, computation graphs, design by contract, validators, long-horizon reasoning, autonomous research, neural-symbolic systems, llm systems, research automation\nCategories: Mathematics\nExpected Artifacts: Paper, Code\nRelated Links: https://arxiv.org/abs/2604.05018, https://arxiv.org/abs/2402.00854, Multi-agent LLM orchestration frameworks, Design-by-contract methods for software and autonomous systems, /api/files/ada8821f-6217-432d-9d5e-7b7276285bea?name=quarks.zip\nDataset Links: None",
+  "root_run_id": "d7290b33-7122-47ca-a09f-55b5c26d0392",
+  "run_id": "194db93d-3481-4977-b486-257561860b08",
+  "session_id": "d7290b33-7122-47ca-a09f-55b5c26d0392",
+  "tags": [
+    "multi-agent systems",
+    "orchestration",
+    "computation graphs",
+    "design by contract",
+    "validators",
+    "long-horizon reasoning",
+    "autonomous research",
+    "neural-symbolic systems",
+    "llm systems",
+    "research automation"
+  ],
+  "target_deadline": "2026-04-22",
+  "title": "Contract-Governed Multi-Agent Graph Orchestration for Long-Horizon Autonomous Research Pipelines",
+  "updated_at": "2026-04-24 07:22:43.536302+00:00"
+}

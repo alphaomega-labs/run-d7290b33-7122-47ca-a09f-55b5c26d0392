@@ -1,0 +1,97 @@
+{
+  "figures": [
+    "paper/figures/iter_1/contract_core_workflow_diagram.pdf",
+    "paper/figures/iter_1/branch_memory_regimes.pdf",
+    "paper/figures/iter_1/assurance_boundary_counterexample.pdf"
+  ],
+  "figure_preview_paths": [
+    "experiments/contract_core_validation/iter_1/figure_previews/contract_core_workflow_diagram.png",
+    "experiments/contract_core_validation/iter_1/figure_previews/branch_memory_regimes.png",
+    "experiments/contract_core_validation/iter_1/figure_previews/assurance_boundary_counterexample.png"
+  ],
+  "tables": [
+    "paper/tables/iter_1/theorem_audit_summary.csv",
+    "paper/tables/iter_1/notation_contract_core.csv",
+    "paper/tables/iter_1/implementation_alignment_audit.csv"
+  ],
+  "datasets": [
+    "experiments/data/typed_workflow_audit_suite_v1/iter_1/manifest.json",
+    "experiments/data/typed_workflow_audit_suite_v1/iter_1/contract_cases.json",
+    "experiments/data/typed_workflow_audit_suite_v1/iter_1/memory_cases.json",
+    "experiments/data/typed_workflow_audit_suite_v1/iter_1/assurance_cases.json",
+    "experiments/data/typed_workflow_audit_suite_v1/iter_1/stress_cases.json"
+  ],
+  "sympy_reports": [
+    "experiments/reports/iter_1/contract_core_symbolic_audit.md"
+  ],
+  "visual_qa_report_path": "experiments/contract_core_validation/iter_1/visual_qa.json",
+  "visual_qa_records": [
+    {
+      "element_id": "pe-figure-contract-flow",
+      "figure_path": "paper/figures/iter_1/contract_core_workflow_diagram.pdf",
+      "preview_path": "experiments/contract_core_validation/iter_1/figure_previews/contract_core_workflow_diagram.png",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_rasterized",
+        "png_dimensions_checked",
+        "bbox_tight_export_used",
+        "axis_labels_and_legends_written_in_generator"
+      ],
+      "unresolved_issues": [],
+      "notes": "Raster preview dimensions: 1367x621."
+    },
+    {
+      "element_id": "pe-figure-memory-regimes",
+      "figure_path": "paper/figures/iter_1/branch_memory_regimes.pdf",
+      "preview_path": "experiments/contract_core_validation/iter_1/figure_previews/branch_memory_regimes.png",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_rasterized",
+        "png_dimensions_checked",
+        "bbox_tight_export_used",
+        "axis_labels_and_legends_written_in_generator"
+      ],
+      "unresolved_issues": [],
+      "notes": "Raster preview dimensions: 1396x1147."
+    },
+    {
+      "element_id": "pe-figure-assurance-boundary",
+      "figure_path": "paper/figures/iter_1/assurance_boundary_counterexample.pdf",
+      "preview_path": "experiments/contract_core_validation/iter_1/figure_previews/assurance_boundary_counterexample.png",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_rasterized",
+        "png_dimensions_checked",
+        "bbox_tight_export_used",
+        "axis_labels_and_legends_written_in_generator"
+      ],
+      "unresolved_issues": [],
+      "notes": "Raster preview dimensions: 1818x798."
+    }
+  ],
+  "figure_captions": {
+    "paper/figures/iter_1/contract_core_workflow_diagram.pdf": "Panel intent and variables are generated from the proof-validation design. Use the figure title and labels directly, and state that uncertainty refers to finite audit support rather than theorem truth.",
+    "paper/figures/iter_1/branch_memory_regimes.pdf": "Panel intent and variables are generated from the proof-validation design. Use the figure title and labels directly, and state that uncertainty refers to finite audit support rather than theorem truth.",
+    "paper/figures/iter_1/assurance_boundary_counterexample.pdf": "Panel intent and variables are generated from the proof-validation design. Use the figure title and labels directly, and state that uncertainty refers to finite audit support rather than theorem truth."
+  },
+  "claim_support": {
+    "dm-c1-contract-dag-admissibility": {
+      "support_status": "supported",
+      "reason": "Supported in the restricted typed DAG regime; explicit unsound-adapter and inadmissible-aggregator witnesses bound the claim.",
+      "appendix_artifact": "paper/appendix/iter_1/derivation_details.md"
+    },
+    "dm-c2-memory-provenance": {
+      "support_status": "supported",
+      "reason": "Supported only for branch-local append-only memory; merge-enabled and stale-replay regimes remain explicit boundary failures.",
+      "appendix_artifact": "paper/appendix/iter_1/counterexample_bundle.md"
+    },
+    "dm-c3-assurance-boundary": {
+      "support_status": "supported",
+      "reason": "Mixed but decisive: the negative assurance witness holds broadly, while the positive corollary is supported only for the restricted typed property bundle.",
+      "appendix_artifact": "paper/appendix/iter_1/counterexample_bundle.md"
+    }
+  }
+}

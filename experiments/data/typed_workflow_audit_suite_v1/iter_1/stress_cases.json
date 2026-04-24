@@ -1,0 +1,452 @@
+[
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 11,
+    "regime": "branch_merge",
+    "parameters": {
+      "stress_dimension": "branch_merge"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "branch_merge boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 11,
+    "regime": "hidden_state",
+    "parameters": {
+      "stress_dimension": "hidden_state"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "hidden_state boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 11,
+    "regime": "semantic_quality",
+    "parameters": {
+      "stress_dimension": "semantic_quality"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "semantic_quality boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 11,
+    "regime": "untyped_execution",
+    "parameters": {
+      "stress_dimension": "untyped_execution"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "untyped_execution boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 11,
+    "regime": "coverage_drop",
+    "parameters": {
+      "stress_dimension": "coverage_drop"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "coverage_drop boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 23,
+    "regime": "branch_merge",
+    "parameters": {
+      "stress_dimension": "branch_merge"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "branch_merge boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 23,
+    "regime": "hidden_state",
+    "parameters": {
+      "stress_dimension": "hidden_state"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "hidden_state boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 23,
+    "regime": "semantic_quality",
+    "parameters": {
+      "stress_dimension": "semantic_quality"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "semantic_quality boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 23,
+    "regime": "untyped_execution",
+    "parameters": {
+      "stress_dimension": "untyped_execution"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "untyped_execution boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 23,
+    "regime": "coverage_drop",
+    "parameters": {
+      "stress_dimension": "coverage_drop"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "coverage_drop boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 37,
+    "regime": "branch_merge",
+    "parameters": {
+      "stress_dimension": "branch_merge"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "branch_merge boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 37,
+    "regime": "hidden_state",
+    "parameters": {
+      "stress_dimension": "hidden_state"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "hidden_state boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 37,
+    "regime": "semantic_quality",
+    "parameters": {
+      "stress_dimension": "semantic_quality"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "semantic_quality boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 37,
+    "regime": "untyped_execution",
+    "parameters": {
+      "stress_dimension": "untyped_execution"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "untyped_execution boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 37,
+    "regime": "coverage_drop",
+    "parameters": {
+      "stress_dimension": "coverage_drop"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "coverage_drop boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 53,
+    "regime": "branch_merge",
+    "parameters": {
+      "stress_dimension": "branch_merge"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "branch_merge boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 53,
+    "regime": "hidden_state",
+    "parameters": {
+      "stress_dimension": "hidden_state"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "hidden_state boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 53,
+    "regime": "semantic_quality",
+    "parameters": {
+      "stress_dimension": "semantic_quality"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "semantic_quality boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 53,
+    "regime": "untyped_execution",
+    "parameters": {
+      "stress_dimension": "untyped_execution"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "untyped_execution boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 53,
+    "regime": "coverage_drop",
+    "parameters": {
+      "stress_dimension": "coverage_drop"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "coverage_drop boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 71,
+    "regime": "branch_merge",
+    "parameters": {
+      "stress_dimension": "branch_merge"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "branch_merge boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 71,
+    "regime": "hidden_state",
+    "parameters": {
+      "stress_dimension": "hidden_state"
+    },
+    "in_regime": false,
+    "local_validators_pass": false,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "hidden_state boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 71,
+    "regime": "semantic_quality",
+    "parameters": {
+      "stress_dimension": "semantic_quality"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "semantic_quality boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 71,
+    "regime": "untyped_execution",
+    "parameters": {
+      "stress_dimension": "untyped_execution"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": true,
+    "witness": "untyped_execution boundary witness",
+    "expected_outcome": "boundary"
+  },
+  {
+    "claim_id": "dm-c1-contract-dag-admissibility",
+    "experiment_id": "exp-proof-boundary-stress",
+    "seed": 71,
+    "regime": "coverage_drop",
+    "parameters": {
+      "stress_dimension": "coverage_drop"
+    },
+    "in_regime": false,
+    "local_validators_pass": true,
+    "global_property_holds": false,
+    "typed_property_holds": false,
+    "provenance_ok": false,
+    "branch_isolation_ok": false,
+    "ledger_monotone": false,
+    "witness": "coverage_drop boundary witness",
+    "expected_outcome": "boundary"
+  }
+]

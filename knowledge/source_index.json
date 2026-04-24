@@ -1,0 +1,1537 @@
+{
+  "source_count": 40,
+  "generated_from": "knowledge/refs.jsonl",
+  "records": [
+    {
+      "id": "from_language_to_action__a_review_of_large_language_models_as_autonomous_agents_and_tool_users",
+      "title": "From language to action: a review of large language models as autonomous agents and tool users",
+      "url": "https://doi.org/10.1007/s10462-025-11471-9",
+      "source_type": "paper",
+      "citation": "Sadia Sultana Chowa, Riasad Alvi, S M Asif Ur Rahman, Md Abdur Rahman, Mohaimenul Azam Khan Raiaan, Md Rafiqul Islam, Mukhtar Hussain, Sami Azam (2026). From language to action: a review of large language models as autonomous agents and too...",
+      "year": 2026,
+      "authors": [
+        "Sadia Sultana Chowa",
+        "Riasad Alvi",
+        "S M Asif Ur Rahman",
+        "Md Abdur Rahman",
+        "Mohaimenul Azam Khan Raiaan",
+        "Md Rafiqul Islam"
+      ],
+      "summary": "The pursuit of human-level artificial intelligence (AI) has significantly advanced the development of autonomous agents and Large Language Models (LLMs). LLMs are now widely utilized as decision-making agents for their ability to interpret instructions, manage sequential tasks, and adapt through feedback.",
+      "contributions": [
+        "The pursuit of human-level artificial intelligence (AI) has significantly advanced the development of autonomous agents and Large Language Models (LLMs)."
+      ],
+      "claims": [
+        "LLMs are now widely utilized as decision-making agents for their ability to interpret instructions, manage sequential tasks, and adapt through feedback."
+      ],
+      "conclusions": [
+        "Finally, we have discussed ten future research directions to overcome these gaps."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "The pursuit of human-level artificial intelligence (AI) has significantly advanced the development of autonomous agents and Large Language Models (LLMs)."
+        }
+      ]
+    },
+    {
+      "id": "paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "url": "http://arxiv.org/abs/2604.05018v1",
+      "source_type": "paper",
+      "citation": "Yiwen Song, Yale Song, Tomas Pfister, Jinsung Yoon (2026). PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing. arXiv. http://arxiv.org/abs/2604.05018v1",
+      "year": 2026,
+      "authors": [
+        "Yiwen Song",
+        "Yale Song",
+        "Tomas Pfister",
+        "Jinsung Yoon"
+      ],
+      "summary": "Presents a multi-agent framework that converts unconstrained pre-writing research materials into submission-ready scientific manuscripts and evaluates the pipeline with a dedicated benchmark.",
+      "assumptions": [
+        "Input materials include noisy but relevant pre-writing artifacts such as notes, experiment logs, and references.",
+        "Specialized agent roles can be composed into a staged writing workflow without requiring a fixed upstream experiment pipeline."
+      ],
+      "contributions": [
+        "Introduces a role-structured manuscript-generation system for long-horizon scientific writing.",
+        "Defines PaperWritingBench to evaluate literature synthesis, figure generation, and manuscript quality from raw materials."
+      ],
+      "claims": [
+        "Structured multi-agent decomposition improves literature review quality and overall manuscript quality relative to simpler automated writers."
+      ],
+      "conclusions": [
+        "In side-by-side human evaluations, PaperOrchestra significantly outperforms autonomous baselines, achieving an absolute win rate margin of 50%-68% in literature review quality, and 14%-38% in overall manuscript quality."
+      ],
+      "limitations": [
+        "The focus is on manuscript assembly from pre-writing materials rather than full formal verification of the underlying research process."
+      ],
+      "future_work": [
+        "Extend the framework to more research domains and tighter integration with upstream experimental agents."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Introduces a role-structured manuscript-generation system for long-horizon scientific writing."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Input materials include noisy but relevant pre-writing artifacts such as notes, experiment logs, and references."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Transforms notes, references, and experiment artifacts into staged drafting, synthesis, and revision steps across specialized agents."
+        }
+      ]
+    },
+    {
+      "id": "a_formal_framework_for_the_specification_and_verification_of_robotic_skills_composition_for_autonomous_behaviors",
+      "title": "A formal framework for the specification and verification of robotic skills composition for autonomous behaviors",
+      "url": "https://doi.org/10.1016/j.robot.2025.105041",
+      "source_type": "paper",
+      "citation": "Baptiste Pelletier, Charles Lesire, Karen Godary-Dejean (2025). A formal framework for the specification and verification of robotic skills composition for autonomous behaviors. Robotics and Autonomous Systems. https://doi.org/10.1016/j.rob...",
+      "venue": "Robotics and Autonomous Systems",
+      "year": 2025,
+      "authors": [
+        "Baptiste Pelletier",
+        "Charles Lesire",
+        "Karen Godary-Dejean"
+      ],
+      "summary": "Introduces a formal framework for composing elementary robotic skills into autonomous missions through Skill Petri nets, composition patterns, and a Robot-Language-based toolchain that generates formal models and controller code.",
+      "assumptions": [
+        "Autonomous missions can be decomposed into formally specified elementary skills and reusable composition patterns.",
+        "Petri-net-based models can express enough mission structure to support verification and code generation for dynamic environments."
+      ],
+      "contributions": [
+        "Defines Skill Petri nets and associated composition patterns for formal mission design.",
+        "Provides a Robot-Language DSL extension and toolchain for generating formal models and controller code from skill compositions.",
+        "Evaluates the framework on an industrial inspection mission use case."
+      ],
+      "conclusions": [
+        "The industrial inspection mission demonstrates that a formally compositional skills framework can bridge mission specification and executable controller generation."
+      ],
+      "notation_seeds": [
+        "Skill Petri nets provide the compositional formal object for mission assembly."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Formal skill composition is needed because non-formal mission design approaches reduce reliability in dynamic environments."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "The framework uses Skill Petri nets, composition patterns, and a Robot-Language DSL extension to generate formal models and controller code."
+        }
+      ]
+    },
+    {
+      "id": "pacti__assume_guarantee_contracts_for_efficient_compositional_analysis_and_design",
+      "title": "Pacti: Assume-Guarantee Contracts for Efficient Compositional Analysis and Design",
+      "url": "https://doi.org/10.1145/3704736",
+      "source_type": "paper",
+      "citation": "Inigo Incer, Apurva Badithela, Josefine B. Graebener, Piergiuseppe Mallozzi, Ayush Pandey, Nicolas Rouquette, Sheng-Jung Yu, Albert Benveniste, Benoit Caillaud, Richard M. Murray, Alberto L. Sangiovanni-Vincentelli, Sanjit A. Seshia (2025)....",
+      "venue": "ACM Transactions on Cyber-Physical Systems",
+      "year": 2025,
+      "authors": [
+        "Inigo Incer",
+        "Apurva Badithela",
+        "Josefine B. Graebener",
+        "Piergiuseppe Mallozzi",
+        "Ayush Pandey",
+        "Nicolas Rouquette"
+      ],
+      "summary": "Presents Pacti, a practical tool for scalable assume-guarantee contract algebra, turning contract-based design theory into executable composition, quotient, and diagnosis operations for system analysis and design.",
+      "assumptions": [
+        "A system interface can be described compositionally through assume-guarantee contracts over explicit interface variables.",
+        "Contract algebra operations such as composition, quotient, and compatibility can be implemented efficiently enough to support practical design workflows."
+      ],
+      "contributions": [
+        "Introduces implementation principles for scaling assume-guarantee contract reasoning in practical tools.",
+        "Provides the Pacti tool for compositional analysis, synthesis support, and incompatibility diagnosis over contracts."
+      ],
+      "claims": [
+        "Contract-based design becomes more usable for real engineering workflows when algebraic operations are implemented efficiently and diagnostically."
+      ],
+      "conclusions": [
+        "Pacti demonstrates that contract algebra can be operationalized as a reusable software substrate for modular system analysis and design."
+      ],
+      "notation_seeds": [
+        "Contract interfaces are organized around explicit interface variables, assumptions, and guarantees."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Pacti provides practical algorithms for scalable assume-guarantee contract algebra in system analysis and design."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract and project documentation",
+          "content": "The tool performs composition, quotient, and diagnosis over contract specifications."
+        }
+      ]
+    },
+    {
+      "id": "a_survey_on_llm_based_multi_agent_systems__workflow__infrastructure__and_challenges",
+      "title": "A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges",
+      "url": "https://doi.org/10.1007/s44336-024-00009-2",
+      "source_type": "paper",
+      "citation": "Xinyi Li, S. Wang, Siqi Zeng, Yu Wu, Yi Yang (2024). A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges. Vicinagearth.. https://doi.org/10.1007/s44336-024-00009-2",
+      "year": 2024,
+      "authors": [
+        "Xinyi Li",
+        "S. Wang",
+        "Siqi Zeng",
+        "Yu Wu",
+        "Yi Yang"
+      ],
+      "summary": "Abstract The pursuit of more intelligent and credible autonomous systems, akin to human society, has been a long-standing endeavor for humans. Leveraging the exceptional reasoning and planning capabilities of large language models (LLMs), LLM-based agents have been proposed and have achieved remarkable success across a...",
+      "contributions": [
+        "Abstract The pursuit of more intelligent and credible autonomous systems, akin to human society, has been a long-standing endeavor for humans."
+      ],
+      "claims": [
+        "Leveraging the exceptional reasoning and planning capabilities of large language models (LLMs), LLM-based agents have been proposed and have achieved remarkable success across a wide array of tasks."
+      ],
+      "conclusions": [
+        "Finally, we discuss in detail several contemporary challenges and provide insights into potential future directions in this domain."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Abstract The pursuit of more intelligent and credible autonomous systems, akin to human society, has been a long-standing endeavor for humans."
+        }
+      ]
+    },
+    {
+      "id": "augmenting_large_language_models_with_chemistry_tools",
+      "title": "Augmenting large language models with chemistry tools",
+      "url": "https://doi.org/10.1038/s42256-024-00832-8",
+      "source_type": "paper",
+      "citation": "Andres M. Bran, Sam Cox, Oliver Schilter, Carlo Baldassari, Andrew Dickson White, Philippe Schwaller (2024). Augmenting large language models with chemistry tools. Nature Machine Intelligence. https://doi.org/10.1038/s42256-024-00832-8",
+      "year": 2024,
+      "authors": [
+        "Andres M. Bran",
+        "Sam Cox",
+        "Oliver Schilter",
+        "Carlo Baldassari",
+        "Andrew Dickson White",
+        "Philippe Schwaller"
+      ],
+      "summary": "Large language models (LLMs) have shown strong performance in tasks across domains but struggle with chemistry-related problems. These models also lack access to external knowledge sources, limiting their usefulness in scientific applications.",
+      "contributions": [
+        "Large language models (LLMs) have shown strong performance in tasks across domains but struggle with chemistry-related problems."
+      ],
+      "claims": [
+        "These models also lack access to external knowledge sources, limiting their usefulness in scientific applications."
+      ],
+      "conclusions": [
+        "Our work not only aids expert chemists and lowers barriers for non-experts but also fosters scientific advancement by bridging the gap between experimental and computational chemistry."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Large language models (LLMs) have shown strong performance in tasks across domains but struggle with chemistry-related problems."
+        }
+      ]
+    },
+    {
+      "id": "graph_of_thoughts__solving_elaborate_problems_with_large_language_models",
+      "title": "Graph of Thoughts: Solving Elaborate Problems with Large Language Models",
+      "url": "https://doi.org/10.1609/aaai.v38i16.29720",
+      "source_type": "paper",
+      "citation": "Maciej Besta, Nils Blach, Ales Kubicek, Robert Gerstenberger, Micha\u0142 Podstawski, Lukas Gianinazzi, Joanna Gajda, Tomasz Lehmann, H. Niewiadomski, Piotr Nyczyk, Torsten Hoefler (2024). Graph of Thoughts: Solving Elaborate Problems with Large...",
+      "year": 2024,
+      "authors": [
+        "Maciej Besta",
+        "Nils Blach",
+        "Ales Kubicek",
+        "Robert Gerstenberger",
+        "Micha\u0142 Podstawski",
+        "Lukas Gianinazzi"
+      ],
+      "summary": "We introduce Graph of Thoughts (GoT): a framework that advances prompting capabilities in large language models (LLMs) beyond those offered by paradigms such as Chain-of-Thought or Tree of Thoughts (ToT). The key idea and primary advantage of GoT is the ability to model the information generated by an LLM as an arbitra...",
+      "contributions": [
+        "We introduce Graph of Thoughts (GoT): a framework that advances prompting capabilities in large language models (LLMs) beyond those offered by paradigms such as Chain-of-Thought or Tree of Thoughts (ToT)."
+      ],
+      "claims": [
+        "The key idea and primary advantage of GoT is the ability to model the information generated by an LLM as an arbitrary graph, where units of information (\"LLM thoughts\") are vertices, and edges correspond to dependencies between these vertices."
+      ],
+      "conclusions": [
+        "This work brings the LLM reasoning closer to human thinking or brain mechanisms such as recurrence, both of which form complex networks"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "We introduce Graph of Thoughts (GoT): a framework that advances prompting capabilities in large language models (LLMs) beyond those offered by paradigms such as Chain-of-Thought or Tree of Thoughts (ToT)."
+        }
+      ]
+    },
+    {
+      "id": "large_language_model_based_multi_agents__a_survey_of_progress_and_challenges",
+      "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
+      "url": "http://arxiv.org/abs/2402.01680v2",
+      "source_type": "paper",
+      "citation": "Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, Nitesh V. Chawla, Olaf Wiest, Xiangliang Zhang (2024). Large Language Model based Multi-Agents: A Survey of Progress and Challenges. arXiv. http://arxiv.org/abs/2402.01680v2",
+      "year": 2024,
+      "authors": [
+        "Taicheng Guo",
+        "Xiuying Chen",
+        "Yaqi Wang",
+        "Ruidi Chang",
+        "Shichao Pei",
+        "Nitesh V. Chawla"
+      ],
+      "summary": "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks. Due to the impressive planning and reasoning abilities of LLMs, they have been used as autonomous agents to do many tasks automatically.",
+      "contributions": [
+        "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks."
+      ],
+      "claims": [
+        "Due to the impressive planning and reasoning abilities of LLMs, they have been used as autonomous agents to do many tasks automatically."
+      ],
+      "conclusions": [
+        "To keep researchers updated on the latest studies, we maintain an open-source GitHub repository, dedicated to outlining the research on LLM-based multi-agent systems."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks."
+        }
+      ]
+    },
+    {
+      "id": "swe_agent__agent_computer_interfaces_enable_automated_software_engineering",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "url": "http://arxiv.org/abs/2405.15793v3",
+      "source_type": "paper",
+      "citation": "John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press (2024). SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering. arXiv. http://arxiv.org/abs/2405.15793v3",
+      "year": 2024,
+      "authors": [
+        "John Yang",
+        "Carlos E. Jimenez",
+        "Alexander Wettig",
+        "Kilian Lieret",
+        "Shunyu Yao",
+        "Karthik Narasimhan"
+      ],
+      "summary": "SWE-agent argues that agent-computer interfaces are a first-class design variable for autonomous software engineering and demonstrates large gains from interface-aware agent design.",
+      "assumptions": [
+        "Language-model agents benefit from task-specific interfaces in the same way human developers benefit from IDEs and shell workflows.",
+        "Repository navigation, editing, and test execution must be surfaced as controllable actions."
+      ],
+      "contributions": [
+        "Introduces an agent-computer interface for repository editing, navigation, and testing.",
+        "Shows strong performance gains on SWE-bench and HumanEvalFix."
+      ],
+      "claims": [
+        "Interface design materially changes autonomous agent performance on long-horizon engineering tasks."
+      ],
+      "conclusions": [
+        "Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+      ],
+      "limitations": [
+        "The results are benchmark-driven and do not by themselves define safe orchestration policies for open-ended research workflows."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Introduces an agent-computer interface for repository editing, navigation, and testing."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Language-model agents benefit from task-specific interfaces in the same way human developers benefit from IDEs and shell workflows."
+        }
+      ]
+    },
+    {
+      "id": "symbolicai__a_framework_for_logic_based_approaches_combining_generative_models_and_solvers",
+      "title": "SymbolicAI: A framework for logic-based approaches combining generative models and solvers",
+      "url": "http://arxiv.org/abs/2402.00854v4",
+      "source_type": "paper",
+      "citation": "Marius-Constantin Dinu, Claudiu Leoveanu-Condrei, Markus Holzleitner, Werner Zellinger, Sepp Hochreiter (2024). SymbolicAI: A framework for logic-based approaches combining generative models and solvers. arXiv. http://arxiv.org/abs/2402.008...",
+      "year": 2024,
+      "authors": [
+        "Marius-Constantin Dinu",
+        "Claudiu Leoveanu-Condrei",
+        "Markus Holzleitner",
+        "Werner Zellinger",
+        "Sepp Hochreiter"
+      ],
+      "summary": "Introduces SymbolicAI, a neuro-symbolic workflow framework that treats LLMs as semantic parsers and composes generative models with symbolic or classical solvers in explainable computational graphs.",
+      "assumptions": [
+        "Natural-language and formal-language instructions can be compiled into compositional workflow operations.",
+        "Generative model outputs can be audited through graph-level quality measures and solver-backed post-processing."
+      ],
+      "contributions": [
+        "Defines a modular logic-based framework for composing LLMs with external solvers.",
+        "Introduces the VERTEX score for evaluating workflow trajectories."
+      ],
+      "claims": [
+        "Logic-based flow management can improve explainability and controllability of complex multi-step generative processes."
+      ],
+      "conclusions": [
+        "The framework codebase and benchmark are linked below."
+      ],
+      "limitations": [
+        "Empirical effectiveness depends on the availability of strong downstream solvers and domain-specific workflow definitions."
+      ],
+      "future_work": [
+        "Broaden multimodal workflows and strengthen solver integration for more domains."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Defines a modular logic-based framework for composing LLMs with external solvers."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Natural-language and formal-language instructions can be compiled into compositional workflow operations."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Builds explainable computational graphs from polymorphic operations over prompts, models, and solvers."
+        }
+      ]
+    },
+    {
+      "id": "the_ai_scientist__towards_fully_automated_open_ended_scientific_discovery",
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "url": "http://arxiv.org/abs/2408.06292v3",
+      "source_type": "paper",
+      "citation": "Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, David Ha (2024). The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery. arXiv. http://arxiv.org/abs/2408.06292v3",
+      "year": 2024,
+      "authors": [
+        "Chris Lu",
+        "Cong Lu",
+        "Robert Tjarko Lange",
+        "Jakob Foerster",
+        "Jeff Clune",
+        "David Ha"
+      ],
+      "summary": "The AI Scientist presents a fully automated scientific-discovery loop that generates ideas, writes code, runs experiments, drafts papers, and simulates review.",
+      "assumptions": [
+        "Research subfields can be instantiated as executable experiment templates with machine-checkable outputs.",
+        "Automated reviewing can serve as a noisy but scalable quality filter."
+      ],
+      "contributions": [
+        "Integrates ideation, coding, experimentation, visualization, paper writing, and review into one autonomous loop.",
+        "Provides cost and automated-review evidence for end-to-end machine-learning research generation."
+      ],
+      "claims": [
+        "A sufficiently structured research loop can autonomously generate papers that pass an automated acceptance threshold."
+      ],
+      "conclusions": [
+        "Our code is open-sourced at https://github.com/SakanaAI/AI-Scientist"
+      ],
+      "limitations": [
+        "The demonstrated domains are narrow machine-learning templates rather than formal theory workflows."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Integrates ideation, coding, experimentation, visualization, paper writing, and review into one autonomous loop."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Research subfields can be instantiated as executable experiment templates with machine-checkable outputs."
+        }
+      ]
+    },
+    {
+      "id": "a_survey_on_large_language_model_based_autonomous_agents",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "url": "http://arxiv.org/abs/2308.11432v7",
+      "source_type": "paper",
+      "citation": "Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, Wayne Xin Zhao, Zhewei Wei, Ji-Rong Wen (2023). A Survey on Large Language Model based Autonomous Agents. arXiv. http://ar...",
+      "year": 2023,
+      "authors": [
+        "Lei Wang",
+        "Chen Ma",
+        "Xueyang Feng",
+        "Zeyu Zhang",
+        "Hao Yang",
+        "Jingsen Zhang"
+      ],
+      "summary": "Autonomous agents have long been a prominent research focus in both academic and industry communities. Previous research in this field often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and thus makes the agents hard to achie...",
+      "contributions": [
+        "Autonomous agents have long been a prominent research focus in both academic and industry communities."
+      ],
+      "claims": [
+        "Previous research in this field often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and thus makes the agents hard to achieve human-like decisions."
+      ],
+      "conclusions": [
+        "To keep track of this field and continuously update our survey, we maintain a repository of relevant references at https://github.com/Paitesanshi/LLM-Agent-Survey."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Autonomous agents have long been a prominent research focus in both academic and industry communities."
+        }
+      ]
+    },
+    {
+      "id": "agentverse__facilitating_multi_agent_collaboration_and_exploring_emergent_behaviors",
+      "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+      "url": "http://arxiv.org/abs/2308.10848v3",
+      "source_type": "paper",
+      "citation": "Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, Chi-Min Chan, Heyang Yu, Yaxi Lu, Yi-Hsin Hung, Chen Qian, Yujia Qin, Xin Cong, Ruobing Xie, Zhiyuan Liu, Maosong Sun, Jie Zhou (2023). AgentVerse: Facilitating Multi-Agent Coll...",
+      "year": 2023,
+      "authors": [
+        "Weize Chen",
+        "Yusheng Su",
+        "Jingwei Zuo",
+        "Cheng Yang",
+        "Chenfei Yuan",
+        "Chi-Min Chan"
+      ],
+      "summary": "AgentVerse proposes a multi-agent framework that dynamically composes collaborative agent groups and analyzes emergent social behaviors during task execution.",
+      "assumptions": [
+        "Human-group analogies are informative for designing collaborative agent teams.",
+        "Emergent interaction patterns can be leveraged or mitigated through system-level policies."
+      ],
+      "contributions": [
+        "Provides a framework for collaborative group composition and emergent-behavior analysis in LLM agents."
+      ],
+      "claims": [
+        "Multi-agent groups can outperform single agents on tasks requiring coordination and specialization."
+      ],
+      "conclusions": [
+        "Our codes for \\framework will soon be released at \\url{https://github.com/OpenBMB/AgentVerse}."
+      ],
+      "limitations": [
+        "Emergent behaviors can be both beneficial and destabilizing without policy-level control."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Provides a framework for collaborative group composition and emergent-behavior analysis in LLM agents."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Human-group analogies are informative for designing collaborative agent teams."
+        }
+      ]
+    },
+    {
+      "id": "autogen__enabling_next_gen_llm_applications_via_multi_agent_conversation",
+      "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "url": "http://arxiv.org/abs/2308.08155v2",
+      "source_type": "paper",
+      "citation": "Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah, Ryen W White, Doug Burger, Chi Wang (2023). AutoGen: Enabling Next-Gen LLM Applications via M...",
+      "year": 2023,
+      "authors": [
+        "Qingyun Wu",
+        "Gagan Bansal",
+        "Jieyu Zhang",
+        "Yiran Wu",
+        "Beibin Li",
+        "Erkang Zhu"
+      ],
+      "summary": "Defines AutoGen as a framework for building applications from conversable agents that exchange messages, use tools, and coordinate human and machine participation.",
+      "assumptions": [
+        "Task performance can be improved by decomposing work across agents with distinct prompts, tools, and stopping rules.",
+        "Message passing is the primary abstraction for coordination."
+      ],
+      "contributions": [
+        "Provides a programming framework for multi-agent conversations with tools and humans in the loop.",
+        "Shows how agent composition reduces prompt-engineering burden for complex LLM applications."
+      ],
+      "claims": [
+        "Conversational agent composition offers a reusable substrate for tool use, planning, and delegation."
+      ],
+      "conclusions": [
+        "Empirical studies demonstrate the effectiveness of the framework in many example applications, with domains ranging from mathematics, coding, question answering, operations research, online decision-making, entertainment, etc."
+      ],
+      "limitations": [
+        "Safety, accountability, and conversational drift remain open engineering challenges in multi-agent deployments."
+      ],
+      "future_work": [
+        "Improve evaluation, safety controls, and conversation-level debugging."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Provides a programming framework for multi-agent conversations with tools and humans in the loop."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Task performance can be improved by decomposing work across agents with distinct prompts, tools, and stopping rules."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Coordinates task execution through iterative agent messages, tool calls, and optional human intervention."
+        }
+      ]
+    },
+    {
+      "id": "autonomous_chemical_research_with_large_language_models",
+      "title": "Autonomous chemical research with large language models",
+      "url": "https://doi.org/10.1038/s41586-023-06792-0",
+      "source_type": "paper",
+      "citation": "Daniil A. Boiko, Robert MacKnight, Ben Kline, Gabriel dos Passos Gomes (2023). Autonomous chemical research with large language models. Nature. https://doi.org/10.1038/s41586-023-06792-0",
+      "year": 2023,
+      "authors": [
+        "Daniil A. Boiko",
+        "Robert MacKnight",
+        "Ben Kline",
+        "Gabriel dos Passos Gomes"
+      ],
+      "summary": "Transformer-based large language models are making significant strides in various fields, such as natural language processing<sup>1-5</sup>, biology<sup>6,7</sup>, chemistry<sup>8-10</sup> and computer programming<sup>11,12</sup>. Here, we show the development and capabilities of Coscientist, an artificial intelligence...",
+      "contributions": [
+        "Transformer-based large language models are making significant strides in various fields, such as natural language processing<sup>1-5</sup>, biology<sup>6,7</sup>, chemistry<sup>8-10</sup> and computer programming<sup>11,12</sup>."
+      ],
+      "claims": [
+        "Here, we show the development and capabilities of Coscientist, an artificial intelligence system driven by GPT-4 that autonomously designs, plans and performs complex experiments by incorporating large language models empowered by tools such as internet and documentation search, code execution and experimental automati..."
+      ],
+      "conclusions": [
+        "Our findings demonstrate the versatility, efficacy and explainability of artificial intelligence systems like Coscientist in advancing research."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Transformer-based large language models are making significant strides in various fields, such as natural language processing<sup>1-5</sup>, biology<sup>6,7</sup>, chemistry<sup>8-10</sup> and computer programming<sup>11..."
+        }
+      ]
+    },
+    {
+      "id": "camel__communicative_agents_for__mind__exploration_of_large_language_model_society",
+      "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+      "url": "http://arxiv.org/abs/2303.17760v2",
+      "source_type": "paper",
+      "citation": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, Bernard Ghanem (2023). CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society. arXiv. http://arxiv.org/abs/2303.17760v2",
+      "year": 2023,
+      "authors": [
+        "Guohao Li",
+        "Hasan Abed Al Kader Hammoud",
+        "Hani Itani",
+        "Dmitrii Khizbullin",
+        "Bernard Ghanem"
+      ],
+      "summary": "CAMEL studies role-playing communicative agents and shows how inception prompting and role conditioning can produce autonomous cooperation and conversational data at scale.",
+      "assumptions": [
+        "Agent roles, tasks, and communication protocols can be specified in prompts strongly enough to sustain cooperative interaction.",
+        "Role-playing traces are informative artifacts for understanding agent behavior."
+      ],
+      "contributions": [
+        "Introduces a communicative agent framework based on role playing.",
+        "Generates AI Society and Code conversational datasets for multi-agent study."
+      ],
+      "claims": [
+        "Prompted role specialization can induce scalable autonomous cooperation without human steering every turn."
+      ],
+      "conclusions": [
+        "Our contributions include introducing a novel communicative agent framework, offering a scalable approach for studying the cooperative behaviors and capabilities of multi-agent systems, and open-sourcing our library to support research on communicative agents and beyond: https://github.com/camel-ai/camel."
+      ],
+      "limitations": [
+        "Interactions remain prompt-sensitive and can still drift without stronger validation or memory constraints."
+      ],
+      "future_work": [
+        "Extend the framework to broader social, alignment, and cooperative settings."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Introduces a communicative agent framework based on role playing."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Agent roles, tasks, and communication protocols can be specified in prompts strongly enough to sustain cooperative interaction."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Uses paired role prompts, task specification, and turn-by-turn instruction templates to maintain cooperative dialogue."
+        }
+      ]
+    },
+    {
+      "id": "chatdev__communicative_agents_for_software_development",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "url": "http://arxiv.org/abs/2307.07924v5",
+      "source_type": "paper",
+      "citation": "Chen Qian, Wei Liu, Hongzhang Liu, Nuo Chen, Yufan Dang, Jiahao Li, Cheng Yang, Weize Chen, Yusheng Su, Xin Cong, Juyuan Xu, Dahai Li, Zhiyuan Liu, Maosong Sun (2023). ChatDev: Communicative Agents for Software Development. arXiv. http://ar...",
+      "year": 2023,
+      "authors": [
+        "Chen Qian",
+        "Wei Liu",
+        "Hongzhang Liu",
+        "Nuo Chen",
+        "Yufan Dang",
+        "Jiahao Li"
+      ],
+      "summary": "ChatDev presents a chat-powered software-development organization in which specialized agents collaborate through a defined chat chain and communicative dehallucination.",
+      "assumptions": [
+        "Software-production stages can be represented as specialized conversational phases.",
+        "Constraining what agents may communicate helps suppress hallucinated or off-task interaction."
+      ],
+      "contributions": [
+        "Defines a multi-agent software company abstraction with staged design, coding, and testing roles.",
+        "Introduces communicative dehallucination as a coordination principle."
+      ],
+      "claims": [
+        "Linguistic communication can serve as a unifying interface for autonomous multi-agent problem solving."
+      ],
+      "conclusions": [
+        "The code and data are available at https://github.com/OpenBMB/ChatDev."
+      ],
+      "limitations": [
+        "The framework is tuned for software projects and depends on careful prompt-phase specification."
+      ],
+      "future_work": [
+        "Expand collaboration policies and improve robustness on more complex engineering tasks."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Defines a multi-agent software company abstraction with staged design, coding, and testing roles."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Software-production stages can be represented as specialized conversational phases."
+        }
+      ]
+    },
+    {
+      "id": "dspy__compiling_declarative_language_model_calls_into_self_improving_pipelines",
+      "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+      "url": "http://arxiv.org/abs/2310.03714v1",
+      "source_type": "paper",
+      "citation": "Omar Khattab, Arnav Singhvi, Paridhi Maheshwari, Zhiyuan Zhang, Keshav Santhanam, Sri Vardhamanan, Saiful Haq, Ashutosh Sharma, Thomas T. Joshi, Hanna Moazam, Heather Miller, Matei Zaharia, Christopher Potts (2023). DSPy: Compiling Declarat...",
+      "year": 2023,
+      "authors": [
+        "Omar Khattab",
+        "Arnav Singhvi",
+        "Paridhi Maheshwari",
+        "Zhiyuan Zhang",
+        "Keshav Santhanam",
+        "Sri Vardhamanan"
+      ],
+      "summary": "The ML community is rapidly exploring techniques for prompting language models (LMs) and for stacking them into pipelines that solve complex tasks. Unfortunately, existing LM pipelines are typically implemented using hard-coded \"prompt templates\", i.e.",
+      "contributions": [
+        "The ML community is rapidly exploring techniques for prompting language models (LMs) and for stacking them into pipelines that solve complex tasks."
+      ],
+      "claims": [
+        "Unfortunately, existing LM pipelines are typically implemented using hard-coded \"prompt templates\", i.e."
+      ],
+      "conclusions": [
+        "DSPy is available at https://github.com/stanfordnlp/dspy"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "The ML community is rapidly exploring techniques for prompting language models (LMs) and for stacking them into pipelines that solve complex tasks."
+        }
+      ]
+    },
+    {
+      "id": "formal_methods_for_autonomous_systems",
+      "title": "Formal Methods for Autonomous Systems",
+      "url": "https://doi.org/10.1561/9781638282730",
+      "source_type": "report",
+      "citation": "Tichakorn Wongpiromsarn, Mahsa Ghasemi, Murat Cubuktepe, Georgios Bakirtzis, Steven Carr, Mustafa O. Karabag, Cyrus Neary, Parham Gohari, Ufuk Topcu (2023). Formal Methods for Autonomous Systems. Foundations and Trends in Systems and Contro...",
+      "venue": "Foundations and Trends in Systems and Control",
+      "year": 2023,
+      "authors": [
+        "Tichakorn Wongpiromsarn",
+        "Mahsa Ghasemi",
+        "Murat Cubuktepe",
+        "Georgios Bakirtzis",
+        "Steven Carr",
+        "Mustafa O. Karabag"
+      ],
+      "summary": "Surveys mathematically rigorous verification and synthesis methods for autonomous systems, emphasizing models, specifications, uncertainty, monitoring, and correct-by-construction design across closed, reactive, and probabilistic settings.",
+      "assumptions": [
+        "Autonomous-system behavior and requirements can be represented with formal models and specifications amenable to verification or synthesis.",
+        "Guarantees obtained by formal methods are relative to the fidelity of the chosen model and its assumptions about the environment."
+      ],
+      "contributions": [
+        "Synthesizes the state of the art of formal methods for autonomous systems across verification, synthesis, uncertainty, and monitoring.",
+        "Clarifies how safety, liveness, learning-aware bounds, and monitoring-based recovery interact in autonomous-system assurance."
+      ],
+      "claims": [
+        "Formal methods help bound uncertainty and provide certifiable guarantees for autonomous systems when models and specifications are aligned with the real system."
+      ],
+      "conclusions": [
+        "The monograph identifies future opportunities in reinforcement learning, uncertainty, privacy, explainability, and certification-oriented assurance."
+      ],
+      "limitations": [
+        "Guarantees apply to the formal model rather than directly to the deployed system unless modeling assumptions are validated."
+      ],
+      "future_work": [
+        "Extend formal-methods integration with reinforcement learning, uncertainty handling, privacy, explainability, and certification workflows."
+      ],
+      "notation_seeds": [
+        "Safety corresponds to bad things never happening; liveness corresponds to good things eventually happening."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Formal methods provide rigorous guarantees for autonomous systems through explicit models and specifications."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "introduction",
+          "content": "Assurance depends on the agreement between earlier engineering assumptions and the formal model used for proof."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Monitoring can be used as a mitigation strategy to restore acceptable behavior when a system deviates from expected behavior."
+        }
+      ]
+    },
+    {
+      "id": "generative_agents__interactive_simulacra_of_human_behavior",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://doi.org/10.1145/3586183.3606763",
+      "source_type": "paper",
+      "citation": "Joon Sung Park, Joseph O\u2019Brien, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, Michael S. Bernstein (2023). Generative Agents: Interactive Simulacra of Human Behavior. https://doi.org/10.1145/3586183.3606763",
+      "year": 2023,
+      "authors": [
+        "Joon Sung Park",
+        "Joseph O\u2019Brien",
+        "Carrie J. Cai",
+        "Meredith Ringel Morris",
+        "Percy Liang",
+        "Michael S. Bernstein"
+      ],
+      "summary": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior.",
+      "contributions": [
+        "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools."
+      ],
+      "claims": [
+        "In this paper, we introduce generative agents: computational software agents that simulate believable human behavior."
+      ],
+      "conclusions": [
+        "By fusing large language models with computational interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools."
+        }
+      ]
+    },
+    {
+      "id": "language_agent_tree_search_unifies_reasoning_acting_and_planning_in_language_models",
+      "title": "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models",
+      "url": "http://arxiv.org/abs/2310.04406v3",
+      "source_type": "paper",
+      "citation": "Andy Zhou, Kai Yan, Michal Shlapentokh-Rothman, Haohan Wang, Yu-Xiong Wang (2023). Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models. arXiv. http://arxiv.org/abs/2310.04406v3",
+      "year": 2023,
+      "authors": [
+        "Andy Zhou",
+        "Kai Yan",
+        "Michal Shlapentokh-Rothman",
+        "Haohan Wang",
+        "Yu-Xiong Wang"
+      ],
+      "summary": "Language Agent Tree Search extends tree-search ideas to agents that reason, act, and plan with self-reflection and environment feedback inside the search loop.",
+      "assumptions": [
+        "Environment feedback and model self-reflection can be integrated as search guidance.",
+        "Agent planning can be represented as a tree over action-conditioned language states."
+      ],
+      "contributions": [
+        "Unifies reasoning, acting, and planning in a tree-search framework for language agents."
+      ],
+      "claims": [
+        "Search with feedback-guided reflection outperforms flatter agent loops on planning-intensive tasks."
+      ],
+      "conclusions": [
+        "Code can be found at https://github.com/lapisrocks/LanguageAgentTreeSearch"
+      ],
+      "limitations": [
+        "The method inherits tree-search cost and depends on useful evaluative signals."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Unifies reasoning, acting, and planning in a tree-search framework for language agents."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Environment feedback and model self-reflection can be integrated as search guidance."
+        }
+      ]
+    },
+    {
+      "id": "metagpt__meta_programming_for_a_multi_agent_collaborative_framework",
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "url": "http://arxiv.org/abs/2308.00352v7",
+      "source_type": "paper",
+      "citation": "Sirui Hong, Mingchen Zhuge, Jiaqi Chen, Xiawu Zheng, Yuheng Cheng, Ceyao Zhang, Jinlin Wang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, Lingfeng Xiao, Chenglin Wu, J\u00fcrgen Schmidhuber (2023). MetaGPT: Meta Programmi...",
+      "year": 2023,
+      "authors": [
+        "Sirui Hong",
+        "Mingchen Zhuge",
+        "Jiaqi Chen",
+        "Xiawu Zheng",
+        "Yuheng Cheng",
+        "Ceyao Zhang"
+      ],
+      "summary": "MetaGPT frames multi-agent software generation as a standardized operating procedure in which specialized agents exchange structured artifacts instead of free-form chatter.",
+      "assumptions": [
+        "Human software workflows can be abstracted into role-specific SOPs and structured handoff documents.",
+        "Constraining intermediate artifacts reduces cascading hallucinations."
+      ],
+      "contributions": [
+        "Encodes SOP-style workflows into prompt sequences for multi-agent software development.",
+        "Uses structured role outputs such as requirement documents and interface descriptions to stabilize collaboration."
+      ],
+      "claims": [
+        "Role- and document-structured collaboration reduces ambiguity and improves software generation quality."
+      ],
+      "conclusions": [
+        "Our project can be found at https://github.com/geekan/MetaGPT"
+      ],
+      "limitations": [
+        "The workflow is tailored to software-style deliverables and may not transfer directly to proof-heavy scientific tasks."
+      ],
+      "future_work": [
+        "Generalize SOP libraries and improve long-horizon consistency across large project scopes."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Encodes SOP-style workflows into prompt sequences for multi-agent software development."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Human software workflows can be abstracted into role-specific SOPs and structured handoff documents."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Serializes collaboration through manager, architect, engineer, and reviewer style agents with structured intermediate artifacts."
+        }
+      ]
+    },
+    {
+      "id": "plan_and_solve_prompting__improving_zero_shot_chain_of_thought_reasoning_by_large_language_models",
+      "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.147",
+      "source_type": "paper",
+      "citation": "Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, Ee\u2010Peng Lim (2023). Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models. https://doi.org/10.18653/v1/2023.acl-long.147",
+      "year": 2023,
+      "authors": [
+        "Lei Wang",
+        "Wanyu Xu",
+        "Yihuai Lan",
+        "Zhiqiang Hu",
+        "Yunshi Lan",
+        "Roy Ka-Wei Lee"
+      ],
+      "summary": "Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, Ee-Peng Lim. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers).",
+      "contributions": [
+        "Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, Ee-Peng Lim."
+      ],
+      "claims": [
+        "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)."
+      ],
+      "conclusions": [
+        "2023."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, Ee-Peng Lim."
+        }
+      ]
+    },
+    {
+      "id": "reflexion__language_agents_with_verbal_reinforcement_learning",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2303.11366v4",
+      "source_type": "paper",
+      "citation": "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao (2023). Reflexion: Language Agents with Verbal Reinforcement Learning. arXiv. http://arxiv.org/abs/2303.11366v4",
+      "year": 2023,
+      "authors": [
+        "Noah Shinn",
+        "Federico Cassano",
+        "Edward Berman",
+        "Ashwin Gopinath",
+        "Karthik Narasimhan",
+        "Shunyu Yao"
+      ],
+      "summary": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require exte...",
+      "contributions": [
+        "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents."
+      ],
+      "claims": [
+        "However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning."
+      ],
+      "conclusions": [
+        "We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents."
+        }
+      ]
+    },
+    {
+      "id": "self_refine__iterative_refinement_with_self_feedback",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "url": "http://arxiv.org/abs/2303.17651v2",
+      "source_type": "paper",
+      "citation": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, P...",
+      "year": 2023,
+      "authors": [
+        "Aman Madaan",
+        "Niket Tandon",
+        "Prakhar Gupta",
+        "Skyler Hallinan",
+        "Luyu Gao",
+        "Sarah Wiegreffe"
+      ],
+      "summary": "Like humans, large language models (LLMs) do not always generate the best output on their first try. Motivated by how humans refine their written text, we introduce Self-Refine, an approach for improving initial outputs from LLMs through iterative feedback and refinement.",
+      "contributions": [
+        "Like humans, large language models (LLMs) do not always generate the best output on their first try."
+      ],
+      "claims": [
+        "Motivated by how humans refine their written text, we introduce Self-Refine, an approach for improving initial outputs from LLMs through iterative feedback and refinement."
+      ],
+      "conclusions": [
+        "Our work demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test time using our simple, standalone approach."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Like humans, large language models (LLMs) do not always generate the best output on their first try."
+        }
+      ]
+    },
+    {
+      "id": "towards_contract_based_verification_for_autonomous_vessels",
+      "title": "Towards contract-based verification for autonomous vessels",
+      "url": "https://doi.org/10.1016/j.oceaneng.2023.113685",
+      "source_type": "paper",
+      "citation": "Tobias Rye Torben, \u00d8yvind N. Smogeli, Jon Arne Glomsrud, Ingrid Bouwer Utne, Asgeir J. S\u00f8rensen (2023). Towards contract-based verification for autonomous vessels. Ocean Engineering. https://doi.org/10.1016/j.oceaneng.2023.113685",
+      "venue": "Ocean Engineering",
+      "year": 2023,
+      "authors": [
+        "Tobias Rye Torben",
+        "\u00d8yvind N. Smogeli",
+        "Jon Arne Glomsrud",
+        "Ingrid Bouwer Utne",
+        "Asgeir J. S\u00f8rensen"
+      ],
+      "summary": "Develops a contract-based verification methodology for autonomous-vessel control systems, combining assume-guarantee decomposition with simulation-based testing and demonstrating the approach on an autonomous-ferry case study.",
+      "assumptions": [
+        "Component behavior and environment interactions can be represented through assume-guarantee contracts over vessel subsystems.",
+        "Simulation-based testing can be integrated with formal contracts to verify whether implemented components satisfy their contracts."
+      ],
+      "contributions": [
+        "Proposes a four-step methodology for contract-based verification of autonomous vessels.",
+        "Connects formal contract refinement with simulation-based testing in a realistic autonomous-ferry case study."
+      ],
+      "claims": [
+        "Contract-based design enables modular verification for complex autonomous systems operating in uncertain environments."
+      ],
+      "conclusions": [
+        "The case study shows that contract-based verification can organize safety assurance for complex autonomy stacks while preserving component-level modularity."
+      ],
+      "notation_seeds": [
+        "Uses top-level and refined component contracts linked by assume-guarantee reasoning."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "procedure",
+          "locator": "highlights and abstract",
+          "content": "The methodology consists of hazard identification, stepwise contract refinement, simulation-based test definition, and recursive contract-based verification."
+        },
+        {
+          "atom_type": "claim",
+          "locator": "highlights",
+          "content": "Contract-based design enables formal and modular verification for autonomous vessels."
+        }
+      ]
+    },
+    {
+      "id": "tree_of_thoughts__deliberate_problem_solving_with_large_language_models",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "url": "http://arxiv.org/abs/2305.10601v2",
+      "source_type": "paper",
+      "citation": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan (2023). Tree of Thoughts: Deliberate Problem Solving with Large Language Models. arXiv. http://arxiv.org/abs/2305.10601v2",
+      "year": 2023,
+      "authors": [
+        "Shunyu Yao",
+        "Dian Yu",
+        "Jeffrey Zhao",
+        "Izhak Shafran",
+        "Thomas L. Griffiths",
+        "Yuan Cao"
+      ],
+      "summary": "Tree of Thoughts generalizes chain-of-thought prompting by organizing candidate intermediate thoughts into an explicit search tree with self-evaluation, lookahead, and backtracking.",
+      "assumptions": [
+        "Complex reasoning can be decomposed into semantically coherent thought units.",
+        "The model can evaluate or rank intermediate thoughts well enough to guide search."
+      ],
+      "contributions": [
+        "Introduces search over thought states rather than a single left-to-right reasoning trajectory."
+      ],
+      "claims": [
+        "Search over thought branches improves performance on tasks requiring exploration or strategic lookahead."
+      ],
+      "conclusions": [
+        "Code repo with all prompts: https://github.com/princeton-nlp/tree-of-thought-llm."
+      ],
+      "limitations": [
+        "Inference cost increases with branching and depth."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Introduces search over thought states rather than a single left-to-right reasoning trajectory."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Complex reasoning can be decomposed into semantically coherent thought units."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Alternates thought generation, state evaluation, and branch selection or backtracking."
+        }
+      ]
+    },
+    {
+      "id": "voyager__an_open_ended_embodied_agent_with_large_language_models",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "url": "http://arxiv.org/abs/2305.16291v2",
+      "source_type": "paper",
+      "citation": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, Anima Anandkumar (2023). Voyager: An Open-Ended Embodied Agent with Large Language Models. arXiv. http://arxiv.org/abs/2305.16291v2",
+      "year": 2023,
+      "authors": [
+        "Guanzhi Wang",
+        "Yuqi Xie",
+        "Yunfan Jiang",
+        "Ajay Mandlekar",
+        "Chaowei Xiao",
+        "Yuke Zhu"
+      ],
+      "summary": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-gro...",
+      "contributions": [
+        "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention."
+      ],
+      "claims": [
+        "Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification fo..."
+      ],
+      "conclusions": [
+        "We open-source our full codebase and prompts at https://voyager.minedojo.org/."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention."
+        }
+      ]
+    },
+    {
+      "id": "chain_of_thought_prompting_elicits_reasoning_in_large_language_models",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "url": "http://arxiv.org/abs/2201.11903v6",
+      "source_type": "paper",
+      "citation": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou (2022). Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. arXiv. http://arxiv.org/abs/2201.11903v6",
+      "year": 2022,
+      "authors": [
+        "Jason Wei",
+        "Xuezhi Wang",
+        "Dale Schuurmans",
+        "Maarten Bosma",
+        "Brian Ichter",
+        "Fei Xia"
+      ],
+      "summary": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chai...",
+      "contributions": [
+        "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning."
+      ],
+      "claims": [
+        "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting."
+      ],
+      "conclusions": [
+        "For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning."
+        }
+      ]
+    },
+    {
+      "id": "react__synergizing_reasoning_and_acting_in_language_models",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "url": "http://arxiv.org/abs/2210.03629v3",
+      "source_type": "paper",
+      "citation": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao (2022). ReAct: Synergizing Reasoning and Acting in Language Models. arXiv. http://arxiv.org/abs/2210.03629v3",
+      "year": 2022,
+      "authors": [
+        "Shunyu Yao",
+        "Jeffrey Zhao",
+        "Dian Yu",
+        "Nan Du",
+        "Izhak Shafran",
+        "Karthik Narasimhan"
+      ],
+      "summary": "ReAct interleaves explicit reasoning traces with environment actions so that models can plan, gather observations, and revise behavior inside a single prompt protocol.",
+      "assumptions": [
+        "Tasks provide an environment or knowledge source that can return observations after actions.",
+        "Reasoning traces and actions can be represented as alternating textual primitives."
+      ],
+      "contributions": [
+        "Introduces the reasoning-action interleaving protocol for language-model agents."
+      ],
+      "claims": [
+        "Interleaving reasoning with tool or environment actions improves performance and interpretability over reasoning-only prompting."
+      ],
+      "conclusions": [
+        "Project site with code: https://react-lm.github.io"
+      ],
+      "limitations": [
+        "Performance depends on prompt design and reliable environment responses."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Introduces the reasoning-action interleaving protocol for language-model agents."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Tasks provide an environment or knowledge source that can return observations after actions."
+        },
+        {
+          "atom_type": "procedure",
+          "locator": "abstract",
+          "content": "Runs repeated Thought/Action/Observation loops until termination."
+        }
+      ]
+    },
+    {
+      "id": "neuro_symbolic_artificial_intelligence__the_state_of_the_art",
+      "title": "Neuro-Symbolic Artificial Intelligence: The State of the Art",
+      "url": "https://doi.org/10.3233/faia342",
+      "source_type": "paper",
+      "citation": "Hitzler, Pascal, Sarker, Md Kamruzzaman (2021). Neuro-Symbolic Artificial Intelligence: The State of the Art. Frontiers in artificial intelligence and applications. https://doi.org/10.3233/faia342",
+      "year": 2021,
+      "authors": [
+        "Hitzler, Pascal",
+        "Sarker, Md Kamruzzaman"
+      ],
+      "summary": "Neuro-Symbolic Artificial Intelligence: The State of the Art"
+    },
+    {
+      "id": "program_synthesis_with_large_language_models",
+      "title": "Program Synthesis with Large Language Models",
+      "url": "http://arxiv.org/abs/2108.07732v1",
+      "source_type": "paper",
+      "citation": "Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, Charles Sutton (2021). Program Synthesis with Large Language Models. arXiv. http://arxiv.org/abs/210...",
+      "year": 2021,
+      "authors": [
+        "Jacob Austin",
+        "Augustus Odena",
+        "Maxwell Nye",
+        "Maarten Bosma",
+        "Henryk Michalewski",
+        "David Dohan"
+      ],
+      "summary": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes.",
+      "contributions": [
+        "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages."
+      ],
+      "claims": [
+        "We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes."
+      ],
+      "conclusions": [
+        "We find that even our best models are generally unable to predict the output of a program given a specific input."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages."
+        }
+      ]
+    },
+    {
+      "id": "verdict__a_language_and_framework_for_engineering_cyber_resilient_and_safe_system",
+      "title": "VERDICT: A Language and Framework for Engineering Cyber Resilient and Safe System",
+      "url": "https://doi.org/10.3390/systems9010018",
+      "source_type": "paper",
+      "citation": "Baoluo Meng, Daniel Larraz, Kit Siu, Abha Moitra, John Interrante, William Smith, Saswata Paul, Daniel Prince, Heber Herencia\u2010Zapana, M. Fareed Arif, Moosa Yahyazadeh, Vidhya Tekken Valapil (2021). VERDICT: A Language and Framework for Engi...",
+      "year": 2021,
+      "authors": [
+        "Baoluo Meng",
+        "Daniel Larraz",
+        "Kit Siu",
+        "Abha Moitra",
+        "John Interrante",
+        "William Smith"
+      ],
+      "summary": "The ever-increasing complexity of cyber-physical systems is driving the need for assurance of critical infrastructure and embedded systems. However, traditional methods to secure cyber-physical systems\u2014e.g., using cyber best practices, adapting mechanisms from information technology systems, and penetration testing fol...",
+      "contributions": [
+        "The ever-increasing complexity of cyber-physical systems is driving the need for assurance of critical infrastructure and embedded systems."
+      ],
+      "claims": [
+        "However, traditional methods to secure cyber-physical systems\u2014e.g., using cyber best practices, adapting mechanisms from information technology systems, and penetration testing followed by patching\u2014are becoming ineffective."
+      ],
+      "conclusions": [
+        "This paper describes the VERDICT language and each part of the framework in detail and includes a case study to demonstrate the effectiveness of VERDICT\u2014in this case, a delivery drone."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "The ever-increasing complexity of cyber-physical systems is driving the need for assurance of critical infrastructure and embedded systems."
+        }
+      ]
+    },
+    {
+      "id": "contracts_for_system_design",
+      "title": "Contracts for System Design",
+      "url": "https://doi.org/10.1561/1000000053",
+      "source_type": "paper",
+      "citation": "Albert Benveniste, Beno\u0131\u0302t Caillaud, Dejan Ni\u010dkovi\u0107, Roberto Passerone, Jean-Baptiste Raclet, Philipp Reinkemeier, Alberto Sangiovanni\u2010Vincentelli, Werner Damm, Thomas A. Henzinger, Kim G. Larsen (2018). Contracts for System Design. Foundat...",
+      "year": 2018,
+      "authors": [
+        "Albert Benveniste",
+        "Beno\u0131\u0302t Caillaud",
+        "Dejan Ni\u010dkovi\u0107",
+        "Roberto Passerone",
+        "Jean-Baptiste Raclet",
+        "Philipp Reinkemeier"
+      ],
+      "summary": "Synthesizes contract-based design theory around assumptions, guarantees, composition, and refinement for heterogeneous systems engineering.",
+      "assumptions": [
+        "Components expose interfaces on which assumptions and guarantees can be stated.",
+        "System-level correctness can be reasoned about through composition and refinement of local contracts."
+      ],
+      "contributions": [
+        "Provides a unified treatment of contract theory for system specification, composition, and verification."
+      ],
+      "claims": [
+        "Contracts provide a scalable abstraction for modular design and verification of complex systems."
+      ],
+      "conclusions": [
+        "We illustrate the use of contracts with two examples: requirement engineering for a parking garage management, and the development of contracts for timing and scheduling in the context of the Autosar methodology in use in the automotive sector."
+      ],
+      "limitations": [
+        "Applying contract theory requires disciplined interface boundaries and semantics."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Provides a unified treatment of contract theory for system specification, composition, and verification."
+        },
+        {
+          "atom_type": "assumption",
+          "locator": "abstract",
+          "content": "Components expose interfaces on which assumptions and guarantees can be stated."
+        }
+      ]
+    },
+    {
+      "id": "contract_based_design_of_embedded_systems_integrating_nominal_behavior_and_safety",
+      "title": "Contract-Based Design of Embedded Systems Integrating Nominal Behavior and Safety",
+      "url": "https://doi.org/10.7250/csimq.2015-4.05",
+      "source_type": "paper",
+      "citation": "Bernhard Kaiser, Raphael Weber, Markus F. Oertel, Eckard B\u00f6de, Behrang Monajemi Nejad, Justyna Zander (2015). Contract-Based Design of Embedded Systems Integrating Nominal Behavior and Safety. Complex Systems Informatics and Modeling Quarte...",
+      "year": 2015,
+      "authors": [
+        "Bernhard Kaiser",
+        "Raphael Weber",
+        "Markus F. Oertel",
+        "Eckard B\u00f6de",
+        "Behrang Monajemi Nejad",
+        "Justyna Zander"
+      ],
+      "summary": "The distributed design process for safety-critical embedded systems has become an increasingly difficult challenge: Electronic Control Units (ECUs) in vehicles, for instance, participate in many vehicle functions, while each vehicle function, in turn, is spread across several ECUs. Many suppliers participate in systems...",
+      "contributions": [
+        "The distributed design process for safety-critical embedded systems has become an increasingly difficult challenge: Electronic Control Units (ECUs) in vehicles, for instance, participate in many vehicle functions, while each vehicle function, in turn, is spread across several ECUs."
+      ],
+      "claims": [
+        "Many suppliers participate in systems design and many partial functions are reused from past projects, not always knowing the assumptions at the time of their development."
+      ],
+      "conclusions": [
+        "The extensibility of our approach towards Cyber Physical Systems, which compose themselves at runtime, is briefly outlined at the end of the article."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "The distributed design process for safety-critical embedded systems has become an increasingly difficult challenge: Electronic Control Units (ECUs) in vehicles, for instance, participate in many vehicle functions, while..."
+        }
+      ]
+    },
+    {
+      "id": "applying_design_by_contract_to_feature_oriented_programming",
+      "title": "Applying Design by Contract to Feature-Oriented Programming",
+      "url": "https://doi.org/10.1007/978-3-642-28872-2_18",
+      "source_type": "paper",
+      "citation": "Thomas Th\u00fcm, Ina Schaefer, Martin Kuhlemann, Sven Apel, Gunter Saake (2012). Applying Design by Contract to Feature-Oriented Programming. Lecture notes in computer science. https://doi.org/10.1007/978-3-642-28872-2_18",
+      "year": 2012,
+      "authors": [
+        "Thomas Th\u00fcm",
+        "Ina Schaefer",
+        "Martin Kuhlemann",
+        "Sven Apel",
+        "Gunter Saake"
+      ],
+      "summary": "Applying Design by Contract to Feature-Oriented Programming"
+    },
+    {
+      "id": "a_modal_interface_theory_for_component_based_design",
+      "title": "A Modal Interface Theory for Component-based Design",
+      "url": "https://doi.org/10.3233/fi-2011-416",
+      "source_type": "paper",
+      "citation": "Jean-Baptiste Raclet, \u00c9ric Badouel, Albert Benveniste, Beno\u0131\u0302t Caillaud, Axel Legay, Roberto Passerone (2011). A Modal Interface Theory for Component-based Design. Fundamenta Informaticae. https://doi.org/10.3233/fi-2011-416",
+      "year": 2011,
+      "authors": [
+        "Jean-Baptiste Raclet",
+        "\u00c9ric Badouel",
+        "Albert Benveniste",
+        "Beno\u0131\u0302t Caillaud",
+        "Axel Legay",
+        "Roberto Passerone"
+      ],
+      "summary": "This paper presents the modal interface theory, a unification of interface automata and modal specifications, two radically dissimilar models for interface theories. Interface automata is a game-based model, which allows the designer to express assum",
+      "contributions": [
+        "This paper presents the modal interface theory, a unification of interface automata and modal specifications, two radically dissimilar models for interface theories."
+      ],
+      "claims": [
+        "Interface automata is a game-based model, which allows the designer to express assum"
+      ],
+      "conclusions": [
+        "Interface automata is a game-based model, which allows the designer to express assum"
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "This paper presents the modal interface theory, a unification of interface automata and modal specifications, two radically dissimilar models for interface theories."
+        }
+      ]
+    },
+    {
+      "id": "dafny__an_automatic_program_verifier_for_functional_correctness",
+      "title": "Dafny: An Automatic Program Verifier for Functional Correctness",
+      "url": "https://doi.org/10.1007/978-3-642-17511-4_20",
+      "source_type": "paper",
+      "citation": "K. Rustan M. Leino (2010). Dafny: An Automatic Program Verifier for Functional Correctness. Lecture notes in computer science. https://doi.org/10.1007/978-3-642-17511-4_20",
+      "year": 2010,
+      "authors": [
+        "K. Rustan M. Leino"
+      ],
+      "summary": "Dafny: An Automatic Program Verifier for Functional Correctness"
+    },
+    {
+      "id": "a_brief_account_of_runtime_verification",
+      "title": "A brief account of runtime verification",
+      "url": "https://doi.org/10.1016/j.jlap.2008.08.004",
+      "source_type": "paper",
+      "citation": "Martin Leucker, Christian Schallhart (2008). A brief account of runtime verification. The Journal of Logic and Algebraic Programming. https://doi.org/10.1016/j.jlap.2008.08.004",
+      "year": 2008,
+      "authors": [
+        "Martin Leucker",
+        "Christian Schallhart"
+      ],
+      "summary": "Provides a concise survey of runtime verification as a lightweight complement to exhaustive verification, emphasizing monitor synthesis from formal specifications.",
+      "assumptions": [
+        "Relevant safety or correctness properties can be stated formally enough to monitor executions.",
+        "Observation traces are available at runtime."
+      ],
+      "contributions": [
+        "Clarifies the role of runtime verification between testing and full formal verification."
+      ],
+      "claims": [
+        "Monitoring execution traces against formal properties offers practical assurance when exhaustive verification is infeasible."
+      ],
+      "limitations": [
+        "Runtime monitoring only covers observed executions and not all reachable behaviors."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "content": "Clarifies the role of runtime verification between testing and full formal verification."
+        },
+        {
+          "atom_type": "assumption",
+          "content": "Relevant safety or correctness properties can be stated formally enough to monitor executions."
+        }
+      ]
+    },
+    {
+      "id": "design_by_contract__the_lessons_of_ariane",
+      "title": "Design by contract: the lessons of Ariane",
+      "url": "https://doi.org/10.1109/2.562936",
+      "source_type": "paper",
+      "citation": "J.-M. Jazequel, Bertrand Meyer (1997). Design by contract: the lessons of Ariane. Computer. https://doi.org/10.1109/2.562936",
+      "year": 1997,
+      "authors": [
+        "J.-M. Jazequel",
+        "Bertrand Meyer"
+      ],
+      "summary": "Design by contract is the principle that the interfaces between modules of a software system-especially a mission-critical one-should be governed by precise specifications. The contracts cover mutual obligations (pre-conditions), benefits (post-conditions), and consistency constraints (invariants).",
+      "contributions": [
+        "Design by contract is the principle that the interfaces between modules of a software system-especially a mission-critical one-should be governed by precise specifications."
+      ],
+      "claims": [
+        "The contracts cover mutual obligations (pre-conditions), benefits (post-conditions), and consistency constraints (invariants)."
+      ],
+      "conclusions": [
+        "Without a specification, it is probably safer to redo than to reuse."
+      ],
+      "evidence_atoms": [
+        {
+          "atom_type": "claim",
+          "locator": "abstract",
+          "content": "Design by contract is the principle that the interfaces between modules of a software system-especially a mission-critical one-should be governed by precise specifications."
+        }
+      ]
+    }
+  ]
+}

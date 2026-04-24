@@ -1,0 +1,47 @@
+[
+  {
+    "element_id": "pe-figure-contract-flow",
+    "figure_path": "paper/figures/contract_core_workflow_diagram.pdf",
+    "preview_path": "experiments/contract_core_validation/figure_previews/contract_core_workflow_diagram.png",
+    "status": "passed",
+    "checks": [
+      "pdf_exists",
+      "preview_rasterized",
+      "png_dimensions_checked",
+      "bbox_tight_export_used",
+      "axis_labels_and_legends_written_in_generator"
+    ],
+    "unresolved_issues": [],
+    "notes": "Raster preview dimensions: 1367x621."
+  },
+  {
+    "element_id": "pe-figure-memory-regimes",
+    "figure_path": "paper/figures/branch_memory_regimes.pdf",
+    "preview_path": "experiments/contract_core_validation/figure_previews/branch_memory_regimes.png",
+    "status": "passed",
+    "checks": [
+      "pdf_exists",
+      "preview_rasterized",
+      "png_dimensions_checked",
+      "bbox_tight_export_used",
+      "axis_labels_and_legends_written_in_generator"
+    ],
+    "unresolved_issues": [],
+    "notes": "Raster preview dimensions: 1396x1147."
+  },
+  {
+    "element_id": "pe-figure-assurance-boundary",
+    "figure_path": "paper/figures/assurance_boundary_counterexample.pdf",
+    "preview_path": "experiments/contract_core_validation/figure_previews/assurance_boundary_counterexample.png",
+    "status": "passed",
+    "checks": [
+      "pdf_exists",
+      "preview_rasterized",
+      "png_dimensions_checked",
+      "bbox_tight_export_used",
+      "axis_labels_and_legends_written_in_generator"
+    ],
+    "unresolved_issues": [],
+    "notes": "Raster preview dimensions: 1818x798."
+  }
+]

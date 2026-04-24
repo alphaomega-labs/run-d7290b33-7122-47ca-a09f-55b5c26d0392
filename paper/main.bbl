@@ -1,0 +1,320 @@
+\begin{thebibliography}{38}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Austin et~al.(2021)Austin, Odena, Nye, Bosma, Michalewski, and
+  Dohan]{program_synthesis_with_large_language_models}
+Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski,
+  and David Dohan.
+\newblock Program synthesis with large language models.
+\newblock \url{http://arxiv.org/abs/2108.07732v1}, 2021.
+\newblock URL \url{http://arxiv.org/abs/2108.07732v1}.
+
+\bibitem[Benveniste et~al.(2018)Benveniste, Caillaud, Nickovic, Passerone,
+  Raclet, and Reinkemeier]{contracts_for_system_design}
+Albert Benveniste, Benoıt Caillaud, Dejan Nickovic, Roberto Passerone,
+  Jean-Baptiste Raclet, and Philipp Reinkemeier.
+\newblock Contracts for system design.
+\newblock \url{https://doi.org/10.1561/1000000053}, 2018.
+\newblock URL \url{https://doi.org/10.1561/1000000053}.
+
+\bibitem[Besta et~al.(2024)Besta, Blach, Kubicek, Gerstenberger, Podstawski,
+  and
+  Gianinazzi]{graph_of_thoughts__solving_elaborate_problems_with_large_language_models}
+Maciej Besta, Nils Blach, Ales Kubicek, Robert Gerstenberger, Michał
+  Podstawski, and Lukas Gianinazzi.
+\newblock Graph of thoughts: Solving elaborate problems with large language
+  models.
+\newblock \url{https://doi.org/10.1609/aaai.v38i16.29720}, 2024.
+\newblock URL \url{https://doi.org/10.1609/aaai.v38i16.29720}.
+
+\bibitem[Boiko et~al.(2023)Boiko, MacKnight, Kline, and dos
+  Passos~Gomes]{autonomous_chemical_research_with_large_language_models}
+Daniil~A. Boiko, Robert MacKnight, Ben Kline, and Gabriel dos Passos~Gomes.
+\newblock Autonomous chemical research with large language models.
+\newblock \url{https://doi.org/10.1038/s41586-023-06792-0}, 2023.
+\newblock URL \url{https://doi.org/10.1038/s41586-023-06792-0}.
+
+\bibitem[Bran et~al.(2024)Bran, Cox, Schilter, Baldassari, White, and
+  Schwaller]{augmenting_large_language_models_with_chemistry_tools}
+Andres~M. Bran, Sam Cox, Oliver Schilter, Carlo Baldassari, Andrew~Dickson
+  White, and Philippe Schwaller.
+\newblock Augmenting large language models with chemistry tools.
+\newblock \url{https://doi.org/10.1038/s42256-024-00832-8}, 2024.
+\newblock URL \url{https://doi.org/10.1038/s42256-024-00832-8}.
+
+\bibitem[Chen et~al.(2023)Chen, Su, Zuo, Yang, Yuan, and
+  Chan]{agentverse__facilitating_multi_agent_collaboration_and_exploring_emergent_behaviors}
+Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, and Chi-Min
+  Chan.
+\newblock Agentverse: Facilitating multi-agent collaboration and exploring
+  emergent behaviors.
+\newblock \url{http://arxiv.org/abs/2308.10848v3}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2308.10848v3}.
+
+\bibitem[Chowa et~al.(2026)Chowa, Alvi, Rahman, Rahman, Raiaan, and
+  Islam]{from_language_to_action__a_review_of_large_language_models_as_autonomous_agents_and_tool_users}
+Sadia~Sultana Chowa, Riasad Alvi, S~M Asif~Ur Rahman, Md~Abdur Rahman,
+  Mohaimenul Azam~Khan Raiaan, and Md~Rafiqul Islam.
+\newblock From language to action: a review of large language models as
+  autonomous agents and tool users.
+\newblock \url{https://doi.org/10.1007/s10462-025-11471-9}, 2026.
+\newblock URL \url{https://doi.org/10.1007/s10462-025-11471-9}.
+
+\bibitem[Dinu et~al.(2024)Dinu, Leoveanu-Condrei, Holzleitner, Zellinger, and
+  Hochreiter]{symbolicai__a_framework_for_logic_based_approaches_combining_generative_models_and_solvers}
+Marius-Constantin Dinu, Claudiu Leoveanu-Condrei, Markus Holzleitner, Werner
+  Zellinger, and Sepp Hochreiter.
+\newblock Symbolicai: A framework for logic-based approaches combining
+  generative models and solvers.
+\newblock \url{http://arxiv.org/abs/2402.00854v4}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2402.00854v4}.
+
+\bibitem[Guo et~al.(2024)Guo, Chen, Wang, Chang, Pei, and
+  Chawla]{large_language_model_based_multi_agents__a_survey_of_progress_and_challenges}
+Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, and Nitesh~V.
+  Chawla.
+\newblock Large language model based multi-agents: A survey of progress and
+  challenges.
+\newblock \url{http://arxiv.org/abs/2402.01680v2}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2402.01680v2}.
+
+\bibitem[Hitzler \& Sarker(2021)Hitzler and
+  Sarker]{neuro_symbolic_artificial_intelligence__the_state_of_the_art}
+Pascal Hitzler and Md~Kamruzzaman Sarker.
+\newblock Neuro-symbolic artificial intelligence: The state of the art.
+\newblock \url{https://doi.org/10.3233/faia342}, 2021.
+\newblock URL \url{https://doi.org/10.3233/faia342}.
+
+\bibitem[Hong et~al.(2023)Hong, Zhuge, Chen, Zheng, Cheng, and
+  Zhang]{metagpt__meta_programming_for_a_multi_agent_collaborative_framework}
+Sirui Hong, Mingchen Zhuge, Jiaqi Chen, Xiawu Zheng, Yuheng Cheng, and Ceyao
+  Zhang.
+\newblock Metagpt: Meta programming for a multi-agent collaborative framework.
+\newblock \url{http://arxiv.org/abs/2308.00352v7}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2308.00352v7}.
+
+\bibitem[Incer et~al.(2025)Incer, Badithela, Graebener, Mallozzi, Pandey, and
+  Rouquette]{pacti__assume_guarantee_contracts_for_efficient_compositional_analysis_and_design}
+Inigo Incer, Apurva Badithela, Josefine~B. Graebener, Piergiuseppe Mallozzi,
+  Ayush Pandey, and Nicolas Rouquette.
+\newblock Pacti: Assume-guarantee contracts for efficient compositional
+  analysis and design.
+\newblock \url{https://doi.org/10.1145/3704736}, 2025.
+\newblock URL \url{https://doi.org/10.1145/3704736}.
+
+\bibitem[Jazequel \& Meyer(1997)Jazequel and
+  Meyer]{design_by_contract__the_lessons_of_ariane}
+J.-M. Jazequel and Bertrand Meyer.
+\newblock Design by contract: the lessons of ariane.
+\newblock \url{https://doi.org/10.1109/2.562936}, 1997.
+\newblock URL \url{https://doi.org/10.1109/2.562936}.
+
+\bibitem[Kaiser et~al.(2015)Kaiser, Weber, Oertel, Bode, Nejad, and
+  Zander]{contract_based_design_of_embedded_systems_integrating_nominal_behavior_and_safety}
+Bernhard Kaiser, Raphael Weber, Markus~F. Oertel, Eckard Bode, Behrang~Monajemi
+  Nejad, and Justyna Zander.
+\newblock Contract-based design of embedded systems integrating nominal
+  behavior and safety.
+\newblock \url{https://doi.org/10.7250/csimq.2015-4.05}, 2015.
+\newblock URL \url{https://doi.org/10.7250/csimq.2015-4.05}.
+
+\bibitem[Khattab et~al.(2023)Khattab, Singhvi, Maheshwari, Zhang, Santhanam,
+  and
+  Vardhamanan]{dspy__compiling_declarative_language_model_calls_into_self_improving_pipelines}
+Omar Khattab, Arnav Singhvi, Paridhi Maheshwari, Zhiyuan Zhang, Keshav
+  Santhanam, and Sri Vardhamanan.
+\newblock Dspy: Compiling declarative language model calls into self-improving
+  pipelines.
+\newblock \url{http://arxiv.org/abs/2310.03714v1}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2310.03714v1}.
+
+\bibitem[Leino(2010)]{dafny__an_automatic_program_verifier_for_functional_correctness}
+K.~Rustan~M. Leino.
+\newblock Dafny: An automatic program verifier for functional correctness.
+\newblock \url{https://doi.org/10.1007/978-3-642-17511-4_20}, 2010.
+\newblock URL \url{https://doi.org/10.1007/978-3-642-17511-4_20}.
+
+\bibitem[Leucker \& Schallhart(2008)Leucker and
+  Schallhart]{a_brief_account_of_runtime_verification}
+Martin Leucker and Christian Schallhart.
+\newblock A brief account of runtime verification.
+\newblock \url{https://doi.org/10.1016/j.jlap.2008.08.004}, 2008.
+\newblock URL \url{https://doi.org/10.1016/j.jlap.2008.08.004}.
+
+\bibitem[Li et~al.(2023)Li, Hammoud, Itani, Khizbullin, and
+  Ghanem]{camel__communicative_agents_for__mind__exploration_of_large_language_model_society}
+Guohao Li, Hasan Abed Al~Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and
+  Bernard Ghanem.
+\newblock Camel: Communicative agents for "mind" exploration of large language
+  model society.
+\newblock \url{http://arxiv.org/abs/2303.17760v2}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2303.17760v2}.
+
+\bibitem[Li et~al.(2024)Li, Wang, Zeng, Wu, and
+  Yang]{a_survey_on_llm_based_multi_agent_systems__workflow__infrastructure__and_challenges}
+Xinyi Li, S.~Wang, Siqi Zeng, Yu~Wu, and Yi~Yang.
+\newblock A survey on llm-based multi-agent systems: workflow, infrastructure,
+  and challenges.
+\newblock \url{https://doi.org/10.1007/s44336-024-00009-2}, 2024.
+\newblock URL \url{https://doi.org/10.1007/s44336-024-00009-2}.
+
+\bibitem[Lu et~al.(2024)Lu, Lu, Lange, Foerster, Clune, and
+  Ha]{the_ai_scientist__towards_fully_automated_open_ended_scientific_discovery}
+Chris Lu, Cong Lu, Robert~Tjarko Lange, Jakob Foerster, Jeff Clune, and David
+  Ha.
+\newblock The ai scientist: Towards fully automated open-ended scientific
+  discovery.
+\newblock \url{http://arxiv.org/abs/2408.06292v3}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2408.06292v3}.
+
+\bibitem[Madaan et~al.(2023)Madaan, Tandon, Gupta, Hallinan, Gao, and
+  Wiegreffe]{self_refine__iterative_refinement_with_self_feedback}
+Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, and Sarah
+  Wiegreffe.
+\newblock Self-refine: Iterative refinement with self-feedback.
+\newblock \url{http://arxiv.org/abs/2303.17651v2}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2303.17651v2}.
+
+\bibitem[Meng et~al.(2021)Meng, Larraz, Siu, Moitra, Interrante, and
+  Smith]{verdict__a_language_and_framework_for_engineering_cyber_resilient_and_safe_system}
+Baoluo Meng, Daniel Larraz, Kit Siu, Abha Moitra, John Interrante, and William
+  Smith.
+\newblock Verdict: A language and framework for engineering cyber resilient and
+  safe system.
+\newblock \url{https://doi.org/10.3390/systems9010018}, 2021.
+\newblock URL \url{https://doi.org/10.3390/systems9010018}.
+
+\bibitem[Park et~al.(2023)Park, O’Brien, Cai, Morris, Liang, and
+  Bernstein]{generative_agents__interactive_simulacra_of_human_behavior}
+Joon~Sung Park, Joseph O’Brien, Carrie~J. Cai, Meredith~Ringel Morris, Percy
+  Liang, and Michael~S. Bernstein.
+\newblock Generative agents: Interactive simulacra of human behavior.
+\newblock \url{https://doi.org/10.1145/3586183.3606763}, 2023.
+\newblock URL \url{https://doi.org/10.1145/3586183.3606763}.
+
+\bibitem[Pelletier et~al.(2025)Pelletier, Lesire, and
+  Godary-Dejean]{a_formal_framework_for_the_specification_and_verification_of_robotic_skills_composition_for_autonomous_behaviors}
+Baptiste Pelletier, Charles Lesire, and Karen Godary-Dejean.
+\newblock A formal framework for the specification and verification of robotic
+  skills composition for autonomous behaviors.
+\newblock \url{https://doi.org/10.1016/j.robot.2025.105041}, 2025.
+\newblock URL \url{https://doi.org/10.1016/j.robot.2025.105041}.
+
+\bibitem[Qian et~al.(2023)Qian, Liu, Liu, Chen, Dang, and
+  Li]{chatdev__communicative_agents_for_software_development}
+Chen Qian, Wei Liu, Hongzhang Liu, Nuo Chen, Yufan Dang, and Jiahao Li.
+\newblock Chatdev: Communicative agents for software development.
+\newblock \url{http://arxiv.org/abs/2307.07924v5}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2307.07924v5}.
+
+\bibitem[Raclet et~al.(2011)Raclet, Badouel, Benveniste, Caillaud, Legay, and
+  Passerone]{a_modal_interface_theory_for_component_based_design}
+Jean-Baptiste Raclet, Eric Badouel, Albert Benveniste, Benoıt Caillaud, Axel
+  Legay, and Roberto Passerone.
+\newblock A modal interface theory for component-based design.
+\newblock \url{https://doi.org/10.3233/fi-2011-416}, 2011.
+\newblock URL \url{https://doi.org/10.3233/fi-2011-416}.
+
+\bibitem[Shinn et~al.(2023)Shinn, Cassano, Berman, Gopinath, Narasimhan, and
+  Yao]{reflexion__language_agents_with_verbal_reinforcement_learning}
+Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik
+  Narasimhan, and Shunyu Yao.
+\newblock Reflexion: Language agents with verbal reinforcement learning.
+\newblock \url{http://arxiv.org/abs/2303.11366v4}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2303.11366v4}.
+
+\bibitem[Song et~al.(2026)Song, Song, Pfister, and
+  Yoon]{paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing}
+Yiwen Song, Yale Song, Tomas Pfister, and Jinsung Yoon.
+\newblock Paperorchestra: A multi-agent framework for automated ai research
+  paper writing.
+\newblock \url{http://arxiv.org/abs/2604.05018v1}, 2026.
+\newblock URL \url{http://arxiv.org/abs/2604.05018v1}.
+
+\bibitem[Torben et~al.(2023)Torben, Øyvind N.~Smogeli, Glomsrud, Utne, and
+  Sørensen]{towards_contract_based_verification_for_autonomous_vessels}
+Tobias~Rye Torben, Øyvind N.~Smogeli, Jon~Arne Glomsrud, Ingrid~Bouwer Utne,
+  and Asgeir~J. Sørensen.
+\newblock Towards contract-based verification for autonomous vessels.
+\newblock \url{https://doi.org/10.1016/j.oceaneng.2023.113685}, 2023.
+\newblock URL \url{https://doi.org/10.1016/j.oceaneng.2023.113685}.
+
+\bibitem[Wang et~al.(2023{\natexlab{a}})Wang, Xie, Jiang, Mandlekar, Xiao, and
+  Zhu]{voyager__an_open_ended_embodied_agent_with_large_language_models}
+Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, and Yuke
+  Zhu.
+\newblock Voyager: An open-ended embodied agent with large language models.
+\newblock \url{http://arxiv.org/abs/2305.16291v2}, 2023{\natexlab{a}}.
+\newblock URL \url{http://arxiv.org/abs/2305.16291v2}.
+
+\bibitem[Wang et~al.(2023{\natexlab{b}})Wang, Ma, Feng, Zhang, Yang, and
+  Zhang]{a_survey_on_large_language_model_based_autonomous_agents}
+Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, and Jingsen Zhang.
+\newblock A survey on large language model based autonomous agents.
+\newblock \url{http://arxiv.org/abs/2308.11432v7}, 2023{\natexlab{b}}.
+\newblock URL \url{http://arxiv.org/abs/2308.11432v7}.
+
+\bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Ichter, and
+  Xia]{chain_of_thought_prompting_elicits_reasoning_in_large_language_models}
+Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, and Fei
+  Xia.
+\newblock Chain-of-thought prompting elicits reasoning in large language
+  models.
+\newblock \url{http://arxiv.org/abs/2201.11903v6}, 2022.
+\newblock URL \url{http://arxiv.org/abs/2201.11903v6}.
+
+\bibitem[Wongpiromsarn et~al.(2023)Wongpiromsarn, Ghasemi, Cubuktepe,
+  Bakirtzis, Carr, and Karabag]{formal_methods_for_autonomous_systems}
+Tichakorn Wongpiromsarn, Mahsa Ghasemi, Murat Cubuktepe, Georgios Bakirtzis,
+  Steven Carr, and Mustafa~O. Karabag.
+\newblock Formal methods for autonomous systems.
+\newblock \url{https://doi.org/10.1561/9781638282730}, 2023.
+\newblock URL \url{https://doi.org/10.1561/9781638282730}.
+
+\bibitem[Wu et~al.(2023)Wu, Bansal, Zhang, Wu, Li, and
+  Zhu]{autogen__enabling_next_gen_llm_applications_via_multi_agent_conversation}
+Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, and Erkang Zhu.
+\newblock Autogen: Enabling next-gen llm applications via multi-agent
+  conversation.
+\newblock \url{http://arxiv.org/abs/2308.08155v2}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2308.08155v2}.
+
+\bibitem[Yang et~al.(2024)Yang, Jimenez, Wettig, Lieret, Yao, and
+  Narasimhan]{swe_agent__agent_computer_interfaces_enable_automated_software_engineering}
+John Yang, Carlos~E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, and
+  Karthik Narasimhan.
+\newblock Swe-agent: Agent-computer interfaces enable automated software
+  engineering.
+\newblock \url{http://arxiv.org/abs/2405.15793v3}, 2024.
+\newblock URL \url{http://arxiv.org/abs/2405.15793v3}.
+
+\bibitem[Yao et~al.(2022)Yao, Zhao, Yu, Du, Shafran, and
+  Narasimhan]{react__synergizing_reasoning_and_acting_in_language_models}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, and Karthik
+  Narasimhan.
+\newblock React: Synergizing reasoning and acting in language models.
+\newblock \url{http://arxiv.org/abs/2210.03629v3}, 2022.
+\newblock URL \url{http://arxiv.org/abs/2210.03629v3}.
+
+\bibitem[Yao et~al.(2023)Yao, Yu, Zhao, Shafran, Griffiths, and
+  Cao]{tree_of_thoughts__deliberate_problem_solving_with_large_language_models}
+Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas~L. Griffiths, and Yuan
+  Cao.
+\newblock Tree of thoughts: Deliberate problem solving with large language
+  models.
+\newblock \url{http://arxiv.org/abs/2305.10601v2}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2305.10601v2}.
+
+\bibitem[Zhou et~al.(2023)Zhou, Yan, Shlapentokh-Rothman, Wang, and
+  Wang]{language_agent_tree_search_unifies_reasoning_acting_and_planning_in_language_models}
+Andy Zhou, Kai Yan, Michal Shlapentokh-Rothman, Haohan Wang, and Yu-Xiong Wang.
+\newblock Language agent tree search unifies reasoning acting and planning in
+  language models.
+\newblock \url{http://arxiv.org/abs/2310.04406v3}, 2023.
+\newblock URL \url{http://arxiv.org/abs/2310.04406v3}.
+
+\end{thebibliography}

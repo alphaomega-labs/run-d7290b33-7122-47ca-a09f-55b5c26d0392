@@ -1,0 +1,497 @@
+% This file was adapted from ICLR2022_conference.tex example provided for the ICLR conference
+\documentclass{article} % For LaTeX2e
+\usepackage{conference,times}
+\usepackage{easyReview}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{amsthm,amssymb}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+
+% Please leave these options as they are
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=red,
+    filecolor=magenta,
+    urlcolor=blue,
+    citecolor=purple,
+    pdftitle={Contract-Governed Multi-Agent Graph Orchestration for Long-Horizon Autonomous Research Pipelines},
+    pdfpagemode=FullScreen,
+    }
+
+
+
+\title{Contract-Governed Multi-Agent Graph Orchestration for\\Long-Horizon Autonomous Research Pipelines}
+
+\author{Anonymous Authors \\
+Submission under double-blind review}
+
+\begin{document}
+
+
+\maketitle
+
+\begin{abstract}
+Long-horizon research automation needs stronger semantics than prompt chaining or schema-only artifact passing. We study a restricted contract-governed formulation of Quarks in which a finite active workflow branch is modeled as a typed directed acyclic graph, each node carries explicit assumptions and guarantees over artifact spaces, cross-node transport is mediated by sound adapters and admissible aggregators, and execution state is split into a global append-only provenance ledger and branch-local working memory. Within that regime we prove three results. First, typed local admissibility composes over the branch when the contract premises hold. Second, branch isolation and provenance monotonicity follow from the append-only, non-merge memory discipline. Third, local validator passes do not imply unrestricted graph-level correctness: we construct a two-node counterexample and then prove a narrow positive corollary for a manuscript-defined typed property class under explicit coverage, adapter, and memory assumptions. The proof package is complemented by seeded finite theorem audits and implementation-alignment checks against the Quarks architecture context. The positive audit families close completely in the declared regime, with 40/40 contract-composition cases, 45/45 memory cases, and 15/15 restricted-assurance cases passing; each theorem also retains a nontrivial archive of negative witnesses outside the proved setting. The result is a bounded but useful semantics for research orchestration: it supports typed admissibility, provenance discipline, and limited assurance claims without upgrading branch merges, semantic quality, or unrestricted agent competence into theorem-level guarantees.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+Multi-agent systems have become a standard organizing pattern for language-model agents, software pipelines, and research assistants because they let practitioners decompose long tasks into role-specialized components with explicit intermediate artifacts \citep{from_language_to_action__a_review_of_large_language_models_as_autonomous_agents_and_tool_users,a_survey_on_llm_based_multi_agent_systems__workflow__infrastructure__and_challenges,large_language_model_based_multi_agents__a_survey_of_progress_and_challenges,a_survey_on_large_language_model_based_autonomous_agents}. Systems such as AutoGen, CAMEL, AgentVerse, MetaGPT, and ChatDev show that coordination protocols, role structure, and message specialization materially change long-horizon behavior \citep{autogen__enabling_next_gen_llm_applications_via_multi_agent_conversation,camel__communicative_agents_for__mind__exploration_of_large_language_model_society,agentverse__facilitating_multi_agent_collaboration_and_exploring_emergent_behaviors,metagpt__meta_programming_for_a_multi_agent_collaborative_framework,chatdev__communicative_agents_for_software_development}. The same pattern extends to scientific-writing and automated-research loops, where PaperOrchestra and The AI Scientist treat manuscript assembly, experimentation, and review as staged coordination problems over persistent artifacts \citep{paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing,the_ai_scientist__towards_fully_automated_open_ended_scientific_discovery}. Search, reflection, and repair methods further show that branching and backtracking help language agents recover from early mistakes \citep{chain_of_thought_prompting_elicits_reasoning_in_large_language_models,tree_of_thoughts__deliberate_problem_solving_with_large_language_models,graph_of_thoughts__solving_elaborate_problems_with_large_language_models,language_agent_tree_search_unifies_reasoning_acting_and_planning_in_language_models,react__synergizing_reasoning_and_acting_in_language_models,reflexion__language_agents_with_verbal_reinforcement_learning,self_refine__iterative_refinement_with_self_feedback}.  
+
+What those systems usually do not provide is a precise account of which local checks compose, which memory mechanisms preserve provenance, and which claims must remain at the level of runtime monitoring or empirical evaluation rather than theorem-level guarantee. That gap matters most in long-horizon research pipelines. A research workflow spans acquisition, synthesis, theorem development, validation, writing, revision, and export. Each stage consumes and emits structured artifacts, may branch under uncertainty, and often uses validators or monitors to gate progression. When the pipeline runs for hours or days, a merely operational description of the roles is not enough. We need a mathematical statement of what the orchestration layer preserves, what it cannot preserve, and how far typed interfaces and validators can carry assurance.
+
+Quarks is an appropriate setting for that question because its architecture already treats phases, contracts, semantic expectations, and persistent cross-phase state as first-class objects. The uploaded implementation context exposes typed output schemas, explicit phase manifests, and validator-bearing payloads, while the surrounding documentation emphasizes branching, preserved context, observability, and report generation. Those features are strong evidence that Quarks is not just another prompt chain. They are not, however, a proof that arbitrary long-horizon executions are correct. The manuscript therefore asks a narrower and more defensible question: under what formally stated regime does contract-governed orchestration support a local-to-global typed admissibility result, a branch-local provenance lemma, and a principled assurance boundary?
+
+The answer in this paper is deliberately restricted. We work over a finite active workflow branch represented as a directed acyclic graph. Each node is associated with typed input and output spaces, assumptions, guarantees, and a local transition. Edge transport either matches directly or passes through a sound typed adapter; multiple predecessors are combined only through an admissible aggregator. Execution state is split into a global append-only ledger and branch-local working memory. Branch merges, hidden shared mutable state, and unrestricted semantic-quality predicates are excluded. Within that regime we can state complete proofs and connect them to finite symbolic audits without confusing audit evidence with theorem truth.
+
+The manuscript makes four concrete contributions.
+\begin{itemize}
+\item We define a contract-bounded workflow semantics in which orchestration policies, adapters, aggregators, validators, and memory updates are explicit mathematical objects rather than informal implementation conventions.
+\item We prove a composition theorem showing that typed local admissibility propagates over a finite active branch when every edge is direct-compatible or mediated by a sound adapter and each successor receives an admissible aggregated input.
+\item We prove a branch-local memory lemma and an assurance-boundary theorem that jointly explain why append-only provenance discipline helps but local validator passes alone cannot certify unrestricted graph-level correctness.
+\item We connect the theorem package to proof-oriented validation evidence: seeded finite audits close in the declared regime, while explicit counterexamples mark exactly where the guarantees stop.
+\end{itemize}
+
+The broader relevance of this result is cross-domain. Long-horizon language-agent systems now appear in software engineering, chemistry, robotic planning, and scientific discovery \citep{swe_agent__agent_computer_interfaces_enable_automated_software_engineering,augmenting_large_language_models_with_chemistry_tools,autonomous_chemical_research_with_large_language_models,a_formal_framework_for_the_specification_and_verification_of_robotic_skills_composition_for_autonomous_behaviors}. In each of these settings, designers face the same basic tension: rich tool use and flexible adaptation improve capability, but open-endedness makes unrestricted correctness hard to prove. By importing the discipline of contracts, interface theories, and runtime assurance into research orchestration, we do not solve open-ended autonomy in full. We do show that a meaningful middle ground exists between unstructured prompting and unrealistic total-correctness claims.
+
+The rest of the paper moves quickly from motivation to formal content. \Secref{sec:related} synthesizes the literature boundary that motivates our restricted semantics. \Secref{sec:problem} defines the objects, assumptions, objective, and standing regime. \Secref{sec:formal} proves the composition theorem, and \Secref{sec:memory_assurance} proves the memory lemma, the assurance counterexample, and the restricted positive corollary. \Secref{sec:validation} and \Secref{sec:results} explain how the theorem package was stress-tested with finite audits and how the negative witnesses discipline the claims. \Secref{sec:discussion} states the remaining limitations explicitly instead of hiding them behind architectural rhetoric.
+
+\section{Related Work}
+\label{sec:related}
+Two bodies of literature are necessary for this paper, and neither is sufficient on its own. The first body studies multi-agent orchestration, long-horizon reasoning control, and research automation. The second body studies contracts, interface theories, formal verification, and runtime monitoring. Our contribution sits at their boundary.
+That boundary matters because the manuscript is neither a generic agent survey nor a direct transfer of classical contract algebra into a new application. The literature review must therefore do more than list neighboring systems. It has to separate operational precedents from formal ancestors, identify which parts of the vocabulary we inherit directly, and explain where new objects are required by the Quarks setting. The subsection structure below follows that logic, moving from orchestration practice to reasoning-control mechanisms and then to the assurance literature that makes a bounded theorem paper possible.
+
+On the orchestration side, the most relevant lesson is not simply that many agents can outperform one agent on some benchmarks. It is that long-horizon tasks become legible only after designers introduce explicit roles, intermediate artifacts, and routing structure. Conversation-based systems such as AutoGen and CAMEL demonstrate that multi-agent interaction can expose decomposition and critique patterns, while project-oriented frameworks such as MetaGPT and ChatDev show that staged roles and typed deliverables can stabilize longer workflows \citep{autogen__enabling_next_gen_llm_applications_via_multi_agent_conversation,camel__communicative_agents_for__mind__exploration_of_large_language_model_society,metagpt__meta_programming_for_a_multi_agent_collaborative_framework,chatdev__communicative_agents_for_software_development}. AgentVerse and later surveys make the same point at a broader level: workflow structure, infrastructure, and tool mediation are architectural choices rather than superficial prompt tweaks \citep{agentverse__facilitating_multi_agent_collaboration_and_exploring_emergent_behaviors,from_language_to_action__a_review_of_large_language_models_as_autonomous_agents_and_tool_users,a_survey_on_llm_based_multi_agent_systems__workflow__infrastructure__and_challenges,large_language_model_based_multi_agents__a_survey_of_progress_and_challenges,a_survey_on_large_language_model_based_autonomous_agents}. Those papers justify taking orchestration as a serious systems object, but they do not by themselves provide the typed composition or assurance language needed for theorem statements.
+
+On the formal-methods side, classic contract and interface theories provide exactly the disciplines that orchestration papers often leave implicit: assumptions must be stated, guarantees must be scoped, and composition must be shown under explicit premises rather than inferred from successful examples. Design by contract, modal interfaces, and assume-guarantee frameworks offer reusable semantic patterns for local compatibility and compositional reasoning \citep{design_by_contract__the_lessons_of_ariane,a_modal_interface_theory_for_component_based_design,contracts_for_system_design,pacti__assume_guarantee_contracts_for_efficient_compositional_analysis_and_design}. We invoke those sources at the level of vocabulary, compatibility discipline, and compositional proof style rather than as a claim that one inherited theorem already covers the Quarks setting. Yet those theories were not originally written for LLM-centered research pipelines with branch-local working memory, persistent provenance, and validator-mediated artifact flow. If imported naively, they risk overclaiming by treating open-ended semantic quality as if it were just another local contract predicate. Our review therefore treats the contract literature as a source of proof discipline and notation, not as a drop-in semantics for autonomous research.
+
+The missing bridge is a literature that simultaneously respects orchestration practice and formal assurance boundaries. Runtime verification, autonomous-systems assurance, and recent work on robotic skill composition show why that bridge must be narrow \citep{a_brief_account_of_runtime_verification,formal_methods_for_autonomous_systems,towards_contract_based_verification_for_autonomous_vessels,a_formal_framework_for_the_specification_and_verification_of_robotic_skills_composition_for_autonomous_behaviors}. Monitoring can certify the properties it observes, but it cannot magically promote partial local checks into unrestricted global correctness. Likewise, recent research-paper automation systems such as PaperOrchestra demonstrate the operational plausibility of specialized end-to-end research workflows, yet their main evidence concerns task completion and writing quality rather than formal compositional guarantees \citep{paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing}. This is the exact opening exploited by the present manuscript: use the orchestration literature to motivate the architecture, use the contract literature to discipline the proof language, and then prove only the narrow branch-local claims that the combined setting can honestly support.
+
+\subsection{Multi-Agent Orchestration and Research Pipelines}
+Modern multi-agent LLM systems demonstrate that decomposition matters. AutoGen frames coordination as multi-agent conversation, CAMEL studies role-playing societies, AgentVerse examines collaborative behavior, and MetaGPT and ChatDev translate software-development roles into explicit staged workflows \citep{autogen__enabling_next_gen_llm_applications_via_multi_agent_conversation,camel__communicative_agents_for__mind__exploration_of_large_language_model_society,agentverse__facilitating_multi_agent_collaboration_and_exploring_emergent_behaviors,metagpt__meta_programming_for_a_multi_agent_collaborative_framework,chatdev__communicative_agents_for_software_development}. Surveys now treat role specialization, workflow structure, and infrastructure as first-class design dimensions for agentic systems rather than peripheral engineering choices \citep{from_language_to_action__a_review_of_large_language_models_as_autonomous_agents_and_tool_users,a_survey_on_llm_based_multi_agent_systems__workflow__infrastructure__and_challenges,large_language_model_based_multi_agents__a_survey_of_progress_and_challenges,a_survey_on_large_language_model_based_autonomous_agents}.  
+
+However, these systems usually stop at protocol description and benchmark behavior. They show that role splitting, tool access, and message structure improve task completion, but they do not define when a phase interface is merely a schema and when it becomes a proof-relevant contract. They also rarely state a precise memory law that distinguishes branch-local state from global provenance. Even systems that are closest to our application domain, such as PaperOrchestra and The AI Scientist, rightly focus on end-to-end research or writing loops rather than on a local-to-global theorem for typed orchestration \citep{paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing,the_ai_scientist__towards_fully_automated_open_ended_scientific_discovery}. Quarks differs at exactly this point: the architectural context motivates a semantic treatment of phases and validators, which makes a formal paper possible.
+
+\subsection{Reasoning Control, Search, and Self-Correction}
+Search and repair methods provide the operational intuition for rerouting and recovery. Chain-of-thought prompting exposes intermediate reasoning states; Tree of Thoughts, Graph of Thoughts, and language-agent tree search turn those states into explicit search objects with branching and evaluation \citep{chain_of_thought_prompting_elicits_reasoning_in_large_language_models,tree_of_thoughts__deliberate_problem_solving_with_large_language_models,graph_of_thoughts__solving_elaborate_problems_with_large_language_models,language_agent_tree_search_unifies_reasoning_acting_and_planning_in_language_models}. ReAct couples reasoning with action, while Reflexion and Self-Refine use critique and iterative repair to improve long-horizon behavior \citep{react__synergizing_reasoning_and_acting_in_language_models,reflexion__language_agents_with_verbal_reinforcement_learning,self_refine__iterative_refinement_with_self_feedback}. Voyager and Generative Agents show that memory and replay are central when the horizon becomes long or the environment evolves \citep{voyager__an_open_ended_embodied_agent_with_large_language_models,generative_agents__interactive_simulacra_of_human_behavior}.
+
+This literature motivates why branch-aware orchestration needs more than a fixed linear schedule. But it does not answer our central mathematical question. Search papers usually optimize reasoning quality or task reward; they do not characterize which branch edits preserve typed admissibility or provenance monotonicity. Their objects are heuristically powerful but semantically underconstrained. We therefore use them as comparators for operational expressiveness, not as inherited proofs.
+
+\subsection{Contracts, Interface Theories, and Design by Contract}
+The semantics we need comes instead from contract-based design. Design by contract gave software engineering a vocabulary of preconditions, postconditions, and invariants through the Ariane case-study lineage \citep{design_by_contract__the_lessons_of_ariane}. The overview monograph \emph{Contracts for System Design} is the main broad source here for assume-guarantee composition across systems and components, and we use it together with adjacent contract-based design work as the representative background for composition and refinement \citep{contracts_for_system_design,contract_based_design_of_embedded_systems_integrating_nominal_behavior_and_safety,verdict__a_language_and_framework_for_engineering_cyber_resilient_and_safe_system}. Modal interface theory supplies the compatibility language used to reason about adjacent components \citep{a_modal_interface_theory_for_component_based_design}. Pacti then shows how that lineage can be operationalized as a practical contract algebra with composition, quotient, and diagnosis operators \citep{pacti__assume_guarantee_contracts_for_efficient_compositional_analysis_and_design}.  
+
+These papers provide the closest mathematical ancestry for our contract semantics, but direct transfer is not automatic. Their components are usually physical, embedded, or software modules with explicit interface variables. Our components are research phases that exchange typed artifacts, prompt-derived instructions, validator outcomes, and provenance events. The contribution here is not to reinvent contract theory, but to define a restricted mapping from that theory into long-horizon orchestration and to state the boundary of the mapping clearly.
+
+\subsection{Formal Verification, Runtime Monitoring, and Assurance Boundaries}
+Formal-methods research is explicit about the difference between static guarantees and runtime checks \citep{formal_methods_for_autonomous_systems,dafny__an_automatic_program_verifier_for_functional_correctness}. For the monitoring side we use the concise runtime-verification overview of Leucker and Schallhart as the representative first citation, because it isolates the monitor-versus-proof distinction that matters most for this paper \citep{a_brief_account_of_runtime_verification}. Contract-based assurance for autonomous vessels and formal composition of robotic skills both show that modular assurance becomes tractable only after the designer chooses a disciplined interface language and a narrow validity regime \citep{towards_contract_based_verification_for_autonomous_vessels,a_formal_framework_for_the_specification_and_verification_of_robotic_skills_composition_for_autonomous_behaviors}. Neuro-symbolic systems and compiled tool interfaces reinforce the same lesson from another angle: expressive control becomes scientifically useful only when the interface between symbolic structure and learned components is explicit \citep{symbolicai__a_framework_for_logic_based_approaches_combining_generative_models_and_solvers,dspy__compiling_declarative_language_model_calls_into_self_improving_pipelines,neuro_symbolic_artificial_intelligence__the_state_of_the_art,program_synthesis_with_large_language_models}.
+
+The key gap, then, is not whether monitoring or proofs are valuable. It is how to partition claims for research orchestration. Existing agent papers often rely on validators, critiques, or execution traces, while formal-methods papers require a clean statement of what is proved and what is only monitored. Our assurance-boundary theorem closes exactly that gap for the typed regime studied here: local validators can certify the restricted property class they actually cover, but they do not imply unrestricted graph-level correctness.
+
+Recent research-paper automation systems sharpen the motivation for that distinction. Frameworks such as PaperOrchestra show that specialized agent roles can coordinate literature synthesis, drafting, and revision over a long-horizon research workflow \citep{paperorchestra__a_multi_agent_framework_for_automated_ai_research_paper_writing}. Those systems are important systems precedents because they expose explicit decomposition and artifact flow, but their central questions are about coordination quality, writing quality, and end-to-end task completion. Our manuscript asks a narrower theorem-facing question. Given a Quarks-style phase graph with typed artifacts, validators, and persistent state, which guarantees compose formally, which rely only on monitored evidence, and where does the assurance boundary actually sit? That reframing is what lets the paper inherit useful ideas from orchestration systems without overstating either their empirical results or the scope of classical contract theory.
+
+\section{Problem Setting and Contract Objective}
+\label{sec:problem}
+We now define the formal setting used throughout the paper. The definitions combine inherited contract semantics with manuscript-specific objects required by the Quarks architecture context. At first use we distinguish which ingredients are borrowed and which are introduced in this work.
+This separation is methodologically important. A theorem paper about research orchestration can become misleading in two opposite ways: it can present borrowed contract notions as if they were novel, or it can hide manuscript-specific modeling choices inside apparently standard terminology. The present section avoids both errors. It states the ambient objects explicitly, then marks where the workflow branch, memory split, and objective function narrow the problem to the typed non-merge regime actually supported by the later proofs and audits.
+
+\subsection{Workflow Branches, Contracts, and Typed Artifacts}
+Fix a finite nonempty index set of branches \(B \subset \mathbb{N}_{\ge 1}\). For one active branch \(b \in B\), let
+\[
+\mathcal{G}_b = (V_b,E_b,\tau,\kappa,\alpha,\beta)
+\]
+denote a finite directed acyclic graph. Here \(V_b\) is the node set, \(E_b \subseteq V_b \times V_b\) is the edge set, and \(\tau:V_b \to \mathcal{T}\) assigns a phase type from a finite type alphabet \(\mathcal{T}\). The graph is directed and acyclic because the current theorem package concerns a single active execution branch rather than arbitrary cyclic orchestration or branch merges.
+
+Each node \(v \in V_b\) carries typed artifact spaces \(X_v\) and \(Y_v\), both nonempty sets. We interpret \(X_v\) as the admissible input domain and \(Y_v\) as the typed output codomain for phase \(v\). Following design-by-contract and assume-guarantee reasoning \citep{design_by_contract__the_lessons_of_ariane,contracts_for_system_design,pacti__assume_guarantee_contracts_for_efficient_compositional_analysis_and_design}, node \(v\) also carries a contract
+\[
+\kappa_v = (A_v,G_v,I_v,f_v),
+\]
+where \(A_v \subseteq X_v\) is the assumption set, \(G_v \subseteq Y_v\) is the guarantee set, \(I_v \subseteq X_v \times Y_v \times \mathcal{M}_b\) is an invariant relation, and
+\[
+f_v : A_v \times \mathcal{M}_b \to G_v \times \mathcal{M}_b
+\]
+is the local transition in the active branch memory space \(\mathcal{M}_b\). When \(f_v(x,m)=(y,m')\), the semantics is that phase \(v\) may execute only on admissible inputs \(x \in A_v\), must return an output \(y \in G_v\), and must preserve the invariant \(I_v(x,y,m')\).
+
+For each edge \((u,v) \in E_b\), one of two cases holds. Either \(Y_u\) is directly compatible with the input expected by \(v\), or there exists a manuscript-level adapter \(\alpha_{uv}\) that maps predecessor outputs into an intermediate typed space \(Z_{uv}\subseteq X_v\). When \(v\) has more than one predecessor, a manuscript-level aggregator \(\beta_v\) combines the incoming adapted artifacts into a single candidate input for \(v\). These adapters and aggregators are not inherited as named objects from the contract literature; they are introduced here because the Quarks workflow admits multi-stage artifact transformation and validation. Table~\ref{tab:regime} collects the core symbols and exclusions for this setting so that the later theorem statements can be read against one explicit validity regime rather than against informal architectural intuition.
+
+\begin{table}[t]
+\caption{Core symbols and standing regime for the main theorem package. The table is compact, but it does not replace the inline definitions in the text. Its purpose is to make the validity regime explicit before the proofs: a finite active branch, typed artifact spaces, sound transport maps, and a non-merge memory discipline.}
+\label{tab:regime}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\multicolumn{1}{c}{\bf Symbol} & \multicolumn{1}{c}{\bf Meaning} & \multicolumn{1}{c}{\bf Regime} \\
+\hline
+\(\mathcal{G}_b\) & active workflow branch & finite directed acyclic graph \\
+\(X_v, Y_v\) & typed artifact domain and codomain & explicit nonempty sets \\
+\(\kappa_v\) & local contract at node \(v\) & assumptions, guarantees, invariants, transition \\
+\(\alpha_{uv}\) & edge adapter & sound typed map when needed \\
+\(\beta_v\) & predecessor aggregator & admissible typed combiner \\
+\(L\) & provenance ledger & append-only global trace \\
+\(W_b\) & working memory of branch \(b\) & branch-local mutable state \\
+\(\mathcal{P}_{\mathrm{typed}}\) & restricted positive property class & typed admissibility only \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\begin{figure}[t]
+\begin{center}
+\includegraphics[width=0.67\linewidth]{figures/contract_core_workflow_diagram.pdf}
+\end{center}
+\caption{Contract-bearing workflow branch used in the proofs. The figure shows the active branch as a typed directed acyclic graph with phase-local contracts, optional edge adapters, successor aggregators, and the split between a global provenance ledger and branch-local working memory. Dashed exclusions mark the settings intentionally left outside the theorem regime, including branch merges, hidden shared mutable state, and free-form untyped execution; when audit counts are annotated in the figure, they describe finite audit support and not uncertainty about the theorem statements themselves.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Memory Model, Validators, and the Contract Objective}
+The memory object is manuscript-defined because the implementation context motivates persistent context and branching, but does not itself provide a theorem-ready algebra. We write
+\[
+\mathcal{M}_b := (L,\{W_{b'}\}_{b' \in B}),
+\]
+where \(L\) is a global append-only provenance ledger and \(W_{b'}\) is the working memory of branch \(b'\). The positive regime restricts writes during execution on branch \(b\) to \(L\) and \(W_b\); no transition is allowed to mutate \(W_{b'}\) for \(b' \neq b\). This is the precise meaning of branch-local memory used later.
+
+Each node \(v\) also has a validator
+\[
+\phi_v : X_v \times Y_v \times \mathcal{M}_b \to \{\mathrm{pass},\mathrm{fail},\mathrm{abstain}\}.
+\]
+The codomain includes \(\mathrm{abstain}\) because validator coverage is limited. This follows the proof-versus-monitoring distinction emphasized by runtime verification and autonomous-systems assurance \citep{a_brief_account_of_runtime_verification,formal_methods_for_autonomous_systems,towards_contract_based_verification_for_autonomous_vessels}, while the specific pass/fail/abstain codomain used here is manuscript-defined for the typed workflow regime. A local validator may confirm typed admissibility while remaining silent about broader semantic properties.
+
+Although the paper is proof-first rather than optimization-heavy, the selected path still benefits from an explicit objective and optimality criterion. For a fixed branch \(b\), define the decision variable
+\[
+\pi_b := (\prec_b,\{\alpha_{uv}\}_{(u,v)\in E_b},\{\beta_v\}_{v\in V_b}),
+\]
+where \(\prec_b\) is a topological execution order. Let \(\Pi_b^{\mathrm{adm}}\) be the feasible set of such triples satisfying the standing assumptions introduced below. We then define the manuscript-level contract objective
+\begin{equation}
+\label{eq:objective}
+J_b(\pi_b) := \sum_{v \in V_b} \mathbf{1}\!\left[\phi_v(x_v,y_v,\mathcal{M}_b)=\mathrm{pass}\right].
+\end{equation}
+The associated optimality criterion is not unrestricted task quality. Instead, \(\pi_b\) is \newterm{contract-optimal} when \(J_b(\pi_b)=|V_b|\). Under the theorem conditions, contract-optimality is equivalent to typed admissibility at every node. This is narrower than semantic usefulness, novelty, or human judgment, and we will keep that distinction explicit throughout the paper.
+
+\subsection{Standing Assumptions}
+The main theorem package relies on five assumptions.
+
+\noindent \textbf{A1 (finite active branch).} \(\mathcal{G}_b\) is finite and acyclic, and execution follows a topological order \(\prec_b\).  
+\textbf{A2 (typed local contracts).} For every \(v \in V_b\), \(A_v \subseteq X_v\), \(G_v \subseteq Y_v\), and \(f_v\) is defined only on \(A_v\).  
+\textbf{A3 (sound transport).} For every \((u,v)\in E_b\), direct compatibility holds or there exists a sound adapter \(\alpha_{uv}\) satisfying the condition in Definition~\ref{def:sound-adapter}.  
+\textbf{A4 (admissible aggregation).} For each nonsource node \(v\), the aggregator \(\beta_v\) maps all predecessor-compatible tuples into \(A_v\).  
+\textbf{A5 (branch-local append-only memory).} During positive-regime execution on branch \(b\), updates may extend \(L\) and mutate only \(W_b\); branch merges, deletions, and hidden shared state are excluded.
+
+These assumptions are strong enough to support complete proofs but intentionally weak enough to leave meaningful negative witnesses. The validation artifacts show exactly what fails when any one of them is dropped.
+
+\section{Formal Contract Semantics}
+\label{sec:formal}
+This section establishes the local-to-global typed admissibility theorem. We start with the manuscript-specific definitions of sound adapters and admissible aggregators, then prove the main result by induction over the topological order.
+The order of exposition mirrors the proof dependencies. The theorem is not an abstract black box that takes a graph and returns correctness. It depends first on transport semantics between nodes, then on the aggregation rule for multiple predecessors, and only then on an induction argument over the active branch. Writing the section this way makes it possible to see exactly which hypothesis is doing what work, and it also makes the later negative witnesses easier to interpret because each broken premise has already been isolated formally.
+
+\subsection{Sound Adapters and Admissible Aggregators}
+\begin{definition}[Sound Adapter]
+\label{def:sound-adapter}
+For an edge \((u,v)\in E_b\), a map \(\alpha_{uv}:Y_u\to Z_{uv}\subseteq X_v\) is \emph{sound} if, for every \(y_u\in G_u\), one has \(\alpha_{uv}(y_u)\in Z_{uv}\), and every value presented by \(v\) through that edge is of the form \(\alpha_{uv}(y_u)\) for some \(y_u\in G_u\).
+\end{definition}
+
+\begin{definition}[Admissible Aggregator]
+\label{def:admissible-aggregator}
+Let \(\mathrm{pred}(v)=\{u\in V_b:(u,v)\in E_b\}\). For a nonsource node \(v\), an aggregator
+\[
+\beta_v : \prod_{u\in\mathrm{pred}(v)} Z_{uv}\to X_v
+\]
+is \emph{admissible} if \(\beta_v(z)\in A_v\) for every predecessor tuple \(z=(z_{uv})_{u\in\mathrm{pred}(v)}\) with \(z_{uv}\in Z_{uv}\).
+\end{definition}
+
+Definitions~\ref{def:sound-adapter} and \ref{def:admissible-aggregator} instantiate interface compatibility for typed research artifacts rather than physical ports or embedded controllers. That distinction matters because the aggregator is not a classical contract operator borrowed directly from \citet{contracts_for_system_design}; it is a manuscript-level object introduced to model multi-input phases that combine validated predecessor artifacts. \Figref{fig:workflow} makes the role of these maps concrete.
+
+The next equation records the branch-local update law assumed later.
+\begin{equation}
+\label{eq:memory-update}
+U_v(L,W_b,x_v,y_v) = \big(L \sqcup \ell_v(x_v,y_v),\, U_v^W(W_b,x_v,y_v)\big),
+\end{equation}
+where \(\sqcup\) denotes append-only ledger extension, \(\ell_v\) is the newly recorded provenance event, and no term in \eqref{eq:memory-update} mentions \(W_{b'}\) for \(b' \neq b\). Equation~\eqref{eq:memory-update} is manuscript-defined and not inherited verbatim from the contract literature; it is the minimal update law compatible with the selected Quarks branch model.
+
+\subsection{Composition Theorem}
+We now state the main local-to-global result. The theorem claims only typed admissibility, not semantic correctness of the resulting research output.
+
+\begin{theorem}[Typed Contract Composition on Active Workflow DAGs]
+\label{thm:composition}
+Fix an active branch \(b\in B\) satisfying A1--A5. Assume every source node \(v\) receives an initial input \(x_v\in A_v\). For each edge \((u,v)\in E_b\), assume direct compatibility or a sound adapter \(\alpha_{uv}\). For each nonsource node \(v\), assume an admissible aggregator \(\beta_v\). Then there exists a topological execution of \(\mathcal{G}_b\) such that, for every node \(v\in V_b\), the realized input belongs to \(A_v\), the realized output belongs to \(G_v\), and the resulting execution policy \(\pi_b\) is contract-optimal in the sense of \eqref{eq:objective}.
+\end{theorem}
+
+\begin{proof}
+Let \(v_1,\ldots,v_n\) be any topological ordering of \(V_b\), which exists by A1. We prove by induction on \(k\in\{1,\ldots,n\}\) that after executing the prefix \(v_1,\ldots,v_k\), every executed node \(v_i\) satisfies \(x_{v_i}\in A_{v_i}\), \(y_{v_i}\in G_{v_i}\), and the memory state remains in the positive regime.
+
+For the base case, let \(v_1\) be a source node. By hypothesis its initial input satisfies \(x_{v_1}\in A_{v_1}\). Since \(f_{v_1}\) is defined on \(A_{v_1}\), there exists \((y_{v_1},\mathcal{M}_b')=f_{v_1}(x_{v_1},\mathcal{M}_b)\) with \(y_{v_1}\in G_{v_1}\). By A5 and \eqref{eq:memory-update}, the update touches only \(L\) and \(W_b\), so the positive memory regime is preserved. Hence the claim holds for \(k=1\).
+
+Assume the statement holds through step \(k-1\), and consider node \(v_k\). Every predecessor \(u\in\mathrm{pred}(v_k)\) lies earlier in the topological order, so by the induction hypothesis each predecessor output satisfies \(y_u\in G_u\). If \(u\) is directly compatible with \(v_k\), the transported artifact already lies in the required predecessor-specific subset of \(X_{v_k}\). Otherwise, by Definition~\ref{def:sound-adapter}, the adapted value \(\alpha_{uv_k}(y_u)\) lies in \(Z_{uv_k}\subseteq X_{v_k}\). Therefore the tuple of transported predecessor artifacts belongs to \(\prod_{u\in\mathrm{pred}(v_k)} Z_{uv_k}\). By Definition~\ref{def:admissible-aggregator}, the aggregated value
+\[
+x_{v_k}=\beta_{v_k}\big((z_{uv_k})_{u\in\mathrm{pred}(v_k)}\big)
+\]
+lies in \(A_{v_k}\). Since \(f_{v_k}\) is defined on \(A_{v_k}\), execution produces \((y_{v_k},\mathcal{M}_b'')=f_{v_k}(x_{v_k},\mathcal{M}_b')\) with \(y_{v_k}\in G_{v_k}\). Again A5 ensures that the update preserves the positive memory regime. This closes the induction.
+
+After all \(n\) nodes have executed, every node satisfies its assumption and guarantee sets. Because the validators in the positive regime are defined to pass on exactly those typed admissibility events they cover, each term inside \eqref{eq:objective} equals \(1\), so \(J_b(\pi_b)=|V_b|\). Thus \(\pi_b\) is contract-optimal.
+\end{proof}
+
+The proof is intentionally local. It never appeals to reviewer judgment, semantic novelty, or correctness of the scientific conclusions produced downstream. Its only conclusion is that typed admissibility composes when the transport maps, aggregators, and memory law remain inside the declared regime.
+
+\section{Memory Discipline and the Assurance Boundary}
+\label{sec:memory_assurance}
+The contract-composition theorem is not enough by itself. Long-horizon orchestration also depends on how memory is partitioned and on what exactly validators observe. This section states two positive results and one negative theorem.
+The three statements belong together because they answer complementary questions. The memory lemma explains why provenance remains local and monotone in the declared regime. The assurance counterexample explains why that local discipline still does not certify unrestricted semantics. The restricted corollary then recovers the strongest safe positive implication. Taken together, they prevent the paper from drifting into a vague claim that ``contracts plus validators'' somehow solve open-ended correctness for research automation.
+
+\subsection{Branch-Local Provenance}
+\begin{lemma}[Branch Isolation and Ledger Monotonicity]
+\label{lem:memory}
+Suppose A5 holds and every node update is governed by \eqref{eq:memory-update}. Then for any finite execution prefix on branch \(b\), two properties hold simultaneously:  
+(i) no execution step modifies \(W_{b'}\) for \(b'\neq b\);  
+(ii) if \(L_t\) and \(L_{t+1}\) denote consecutive ledger states, then \(L_{t+1}=L_t\sqcup \ell\) for some event \(\ell\), so \(L_t\) is a prefix of \(L_{t+1}\).
+\end{lemma}
+
+\begin{proof}
+We argue by induction on the length \(t\) of the execution prefix. For \(t=0\), both properties are immediate. Assume they hold through time \(t\), and consider the update produced by node \(v\) at time \(t+1\). Equation~\eqref{eq:memory-update} shows that the next state is formed by two operations only: extension of the ledger by \(\sqcup \ell_v(x_v,y_v)\), and application of \(U_v^W\) to \(W_b\). No term in the update law mentions any \(W_{b'}\) with \(b'\neq b\), so branch isolation is preserved. Because \(\sqcup\) is append-only by definition, the new ledger contains the old ledger as a prefix. Thus both properties hold at time \(t+1\). Induction completes the proof.
+\end{proof}
+
+Lemma~\ref{lem:memory} is modest but important. It says that the memory discipline used by the theorem package is not merely a narrative convenience. It is the exact structural condition that prevents one branch from silently rewriting another branch's working state while still allowing global provenance to accumulate.
+
+\subsection{Why Local Validator Passes Are Not Enough}
+To make the assurance boundary explicit, define the conjunction of local validator passes by
+\begin{equation}
+\label{eq:local-pass}
+\Phi_{\mathrm{loc}}(\sigma) := \bigwedge_{v\in V_b}\left[\phi_v(x_v,y_v,\mathcal{M}_b)=\mathrm{pass}\right],
+\end{equation}
+where \(\sigma\) denotes the realized branch execution trace. We also distinguish two property classes. The manuscript-defined class \(\mathcal{P}_{\mathrm{typed}}\) contains only properties reducible to typed admissibility, declared coverage, and the branch-local memory discipline. A broader class \(\mathcal{P}_{\mathrm{global}}\) may additionally refer to semantic agreement, scientific usefulness, or any property not fully observable to the validators.
+
+\begin{theorem}[Local Pass, Global Fail Counterexample]
+\label{thm:boundary}
+There exists a finite two-node branch execution \(\sigma\) such that \(\Phi_{\mathrm{loc}}(\sigma)\) holds but some property \(P\in\mathcal{P}_{\mathrm{global}}\) fails.
+\end{theorem}
+
+\begin{proof}
+Consider a branch with nodes \(v_1\to v_2\). Let
+\[
+X_{v_1}=Y_{v_1}=X_{v_2}=Y_{v_2}=\{a,b\}.
+\]
+Set \(A_{v_1}=G_{v_1}=A_{v_2}=G_{v_2}=\{a,b\}\). Define both validators to check only type membership in \(\{a,b\}\), so they pass on any typed input-output pair. Let node \(v_1\) emit \(a\), let the edge be directly compatible, and let node \(v_2\) emit \(b\). Because every input and output lies in the declared typed sets, both validators pass, and therefore \(\Phi_{\mathrm{loc}}(\sigma)\) holds.
+
+Now define a global property \(P\in\mathcal{P}_{\mathrm{global}}\) by requiring semantic preservation of the proposition encoded upstream: \(P(\sigma)\) holds only if the artifact emitted by \(v_2\) preserves the semantic content of the artifact emitted by \(v_1\). By construction \(a\neq b\), and the local validators do not test semantic preservation. Hence \(P(\sigma)\) fails although every local validator passes. This is exactly the desired counterexample.
+\end{proof}
+
+The point of Theorem~\ref{thm:boundary} is not that validators are useless. It is that local passes do not imply more than the validators actually inspect. That distinction is often blurred in agent-system papers and needs to be explicit in a theorem paper.
+
+\begin{corollary}[Restricted Positive Implication]
+\label{cor:restricted}
+Let \(\sigma\) be an execution in the regime of Theorem~\ref{thm:composition} and Lemma~\ref{lem:memory}. Assume additionally that validator coverage is exact for typed admissibility and branch-local provenance, meaning that local passes certify precisely the premises used in Theorem~\ref{thm:composition} and Lemma~\ref{lem:memory}. Then
+\begin{equation}
+\label{eq:restricted}
+\Phi_{\mathrm{loc}}(\sigma)\land C_{\mathrm{cover}}\land C_{\mathrm{adapter}}\land C_{\mathrm{memory}}
+\implies \mathcal{P}_{\mathrm{typed}}(\sigma).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Under the stated hypotheses, local validator passes certify that each node execution lies inside the typed assumption and guarantee sets and that the branch-local memory discipline is respected. Theorem~\ref{thm:composition} then yields typed admissibility for every node, while Lemma~\ref{lem:memory} yields branch isolation and ledger monotonicity. The class \(\mathcal{P}_{\mathrm{typed}}\) is defined to contain exactly these properties and no stronger semantic claims. Therefore the conjunction in \eqref{eq:restricted} implies \(\mathcal{P}_{\mathrm{typed}}(\sigma)\).
+\end{proof}
+
+Corollary~\ref{cor:restricted} is intentionally narrow. It does not rehabilitate unrestricted local-to-global assurance. It only states that once coverage, transport, and memory premises are made explicit, the typed properties genuinely do compose.
+
+\section{Validation Substrate and Evidence Construction}
+\label{sec:validation}
+The core results above are proofs, but the manuscript also carries executed validation artifacts. Their role is not to estimate theorem truth. Their role is to test whether the formal regime is internally coherent, whether its exclusions are meaningful, and whether the Quarks implementation context provides honest architectural grounding for the symbols appearing in the paper.
+That distinction between proof and audit is central to the scientific framing. The proofs already establish the main logical claims. The executable artifacts instead answer a different question: if one tries to instantiate the theorem premises in concrete finite cases, do the positive and negative regimes behave the way the mathematics says they should? By keeping that question separate, the manuscript can use finite audits as evidence about formulation quality and claim boundaries without turning them into a surrogate for universal proof.
+
+\subsection{Finite Audit Families}
+The proof-validation stack materializes finite audit families for three claim groups: contract composition, branch-local memory, and the assurance boundary. The contract suite sweeps node counts in \(\{2,3,4,5\}\), maximum indegree in \(\{1,2\}\), adapter regimes in \(\{\mathrm{sound},\mathrm{unsound}\}\), aggregator regimes in \(\{\mathrm{admissible},\mathrm{inadmissible}\}\), and memory regimes in \(\{\mathrm{branch\_local\_append\_only},\mathrm{shared\_mutable}\}\) across fixed seeds \(\{11,23,37,53,71\}\). The memory suite varies branch count, depth, ledger policy, and memory regime. The assurance suite varies property class, coverage regime, and graph size. These sweeps are finite symbolic stress tests, not probabilistic approximations to the proof obligations.
+
+The finite audits still matter for two reasons. First, they expose missing assumptions quickly. If a proposed theorem silently relied on an inadmissible aggregator or on the absence of shared mutation, the negative witness archive would reveal the omission. Second, they make the failure boundary concrete for readers who need more than an abstract caveat. The symbolic report therefore records both positive closure counts and explicit out-of-regime witnesses.
+
+\subsection{Implementation Alignment}
+The theorem package also includes a read-only implementation-alignment audit. This audit does not execute the uploaded Quarks codebase. Instead, it checks whether the central manuscript symbols have code or document anchors in the architecture description. Typed phase contracts, validator-bearing payloads, and explicit phase manifests have field-level architectural evidence. By contrast, the branch-local append-only ledger and the restricted property class \(\mathcal{P}_{\mathrm{typed}}\) remain manuscript-defined extensions. This separation is scientifically useful because it prevents the paper from claiming that every formal object is already present as a proved invariant of the codebase.
+
+The separation between proof and audit is therefore deliberate. Proof establishes what follows from the mathematical assumptions. Finite audits test the adequacy of those assumptions against seeded examples and explicit counterexamples. Implementation alignment explains which objects are architecture-grounded and which are introduced to obtain a tractable theorem package.
+
+\section{Results and Boundary Analysis}
+\label{sec:results}
+We now summarize the theorem-audit evidence and interpret it in the same bounded language as the formal results. Table~\ref{tab:audit} should be read after \Secref{sec:formal} and \Secref{sec:memory_assurance}, because the table is a compact summary of already defined claims rather than a substitute for the definitions and proofs.
+
+\begin{table}[t]
+\caption{Theorem-audit summary for the three central claims. ``Positive cases'' denotes seeded finite executions satisfying the declared premises; the Wilson intervals summarize only the stability of those finite audit families and do not quantify uncertainty about the proofs themselves. ``Negative witnesses'' counts explicit out-of-regime or premise-violating constructions retained to keep the claim boundary visible.}
+\label{tab:audit}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\multicolumn{1}{c}{\bf Claim} & \multicolumn{1}{c}{\bf Pos.} & \multicolumn{1}{c}{\bf Pass} & \multicolumn{1}{c}{\bf Low} & \multicolumn{1}{c}{\bf High} & \multicolumn{1}{c}{\bf Neg.} & \multicolumn{1}{c}{\bf Status} \\
+\hline
+Contract composition & 40 & 40 & 0.9124 & 1.0000 & 280 & supported \\
+Memory discipline & 45 & 45 & 0.9213 & 1.0000 & 180 & supported \\
+Assurance boundary & 15 & 15 & 0.7961 & 1.0000 & 120 & supported \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+Table~\ref{tab:audit} shows a consistent pattern. Positive cases close completely once the premises are enforced, and every theorem retains a substantial negative witness set when a premise is weakened. For contract composition, all 40 seeded positive cases pass, while 280 counterexamples arise from unsound adapters, inadmissible aggregators, or memory regimes that leave the theorem boundary. For the memory lemma, all 45 positive cases pass, while merge-enabled, shared-mutable, ledger-only, and stale-replay regimes generate 180 failures. For the assurance boundary, the positive corollary passes on all 15 restricted typed cases, while 120 false-assurance witnesses remain available when the property class or coverage regime is broadened.
+
+The evidence is therefore strongest not where the claims are broadest, but where they are narrowest and most explicit. The composition theorem is strongest because its premises are structural and easy to audit. The memory lemma is slightly more manuscript-specific because the branch-local ledger split is motivated by architecture evidence rather than directly inherited from the codebase. The assurance result is strongest as a negative theorem: the counterexample is robust, while the positive implication is intentionally confined to \(\mathcal{P}_{\mathrm{typed}}\).
+
+\begin{figure}[t]
+\begin{center}
+\includegraphics[width=0.68\linewidth]{figures/assurance_boundary_counterexample.pdf}
+\end{center}
+\caption{Assurance-boundary evidence summarized as a contrastive diagram. The left panel visualizes a local-pass/global-fail witness in which every validator certifies typed conformance while a broader semantic property still fails; the right panel shows the repaired regime in which explicit coverage, adapter, and memory premises reduce the target to the restricted property class \(\mathcal{P}_{\mathrm{typed}}\). Any exact counts or interval annotations in the figure describe the finite audit family used to test the boundary, whereas the logical direction of the theorem and corollary comes from the proofs in \Secref{sec:memory_assurance}.}
+\label{fig:assurance}
+\end{figure}
+
+\Figref{fig:assurance} is the most direct visual summary of the manuscript's claim boundary. It makes the two assurance layers visible at once: the left panel explains why local validator passes cannot be upgraded into unrestricted graph-level correctness, and the right panel shows the only positive implication we actually prove. This figure tests the main interpretive claim of the paper because it juxtaposes the exact same workflow ingredients under two different property classes. The difference is not the presence or absence of validators. The difference is whether the target claim asks for typed admissibility or for broader semantics outside validator coverage.
+
+The workflow figure in \Figref{fig:workflow} serves a different evidentiary role. It is not a benchmark plot. It is a mechanistic summary of the structural hypotheses used in Theorem~\ref{thm:composition} and Lemma~\ref{lem:memory}. In particular, it shows why the adapter and aggregator objects matter, and why the memory law is split into a global ledger plus branch-local working state. Without that split, the main theorem and lemma would either fail outright or require much stronger hidden premises.
+
+Finally, the implementation-alignment audit constrains what we say about Quarks itself. The architecture context supports explicit typed phases, validators, and publication-facing artifact exports. It does not support a claim that the uploaded codebase already proves the append-only ledger law or the restricted property class. Treating those as manuscript-defined extensions is therefore a strength rather than a weakness. It keeps the paper at a defensible novelty boundary.
+
+\section{Discussion, Limitations, and Future Work}
+\label{sec:discussion}
+The paper's central payoff is conceptual discipline. It shows that a long-horizon research pipeline can support a real theorem package once the designer is willing to narrow the regime: finite active branch, typed artifacts, sound transport, admissible aggregation, and branch-local append-only memory. That is already useful because it separates what can be inherited from contract and assurance theory from what remains implementation-specific or empirical.
+
+The same discipline also clarifies what the paper does \emph{not} show. First, branch merges remain outside the theorem regime. The negative witness archive makes that exclusion substantive rather than cosmetic. Once one branch may overwrite or reconcile another branch's working state, Lemma~\ref{lem:memory} no longer applies directly and Theorem~\ref{thm:composition} loses the clean induction structure that depends on a fixed active branch. Second, the theorem package does not certify unrestricted semantic quality. Theorem~\ref{thm:boundary} exists precisely to prevent that overclaim. A validator can certify that an artifact is well typed and provenance-consistent without certifying that it is insightful, novel, or correct in the ordinary scientific sense. Third, the memory law is architecture-grounded only indirectly. The Quarks context motivates preserved context and explicit phase artifacts, but the append-only ledger plus branch-local working memory split is still a mathematical choice introduced here to make provenance reasoning tractable.
+
+These limitations suggest concrete future work rather than generic calls for ``more experiments.'' A next theorem package could study guarded branch merges by replacing the single active branch with a merge algebra and explicit reconciliation contracts. Another direction is to refine validator coverage into a layered type system so that \(\mathcal{P}_{\mathrm{typed}}\) can be expanded without collapsing into semantic overclaiming. A third direction is empirical rather than formal: once a suitably bounded semantic-quality substrate exists, one could test whether the contract-governed regime correlates with downstream research quality. None of those directions is needed to justify the present manuscript, but each one is required before broader claims become defensible.
+
+\section{Conclusion}
+\label{sec:conclusion}
+This paper formulated a bounded semantics for long-horizon research orchestration and proved three results inside that regime: typed local admissibility composes over finite active workflow DAGs; branch-local working memory plus an append-only ledger preserves branch isolation and provenance monotonicity; and local validator passes do not imply unrestricted graph-level correctness, although they do imply a restricted typed property bundle under explicit coverage assumptions. The accompanying finite audits and implementation-alignment checks reinforce the same message. Strong claims are possible, but only after the workflow objects, transport maps, memory law, and validator coverage are stated precisely. For research-as-a-service systems, that is a practical and conceptual gain: it replaces vague architectural optimism with a theorem package whose scope, evidence, and failure modes are all legible.
+
+\clearpage
+\phantomsection
+\label{sec:end_of_main}
+
+\phantomsection
+\label{sec:bibliography_start}
+\bibliographystyle{conference}
+\bibliography{references}
+
+\appendix
+\clearpage
+\phantomsection
+\label{sec:appendix_start}
+
+\section{Equation Provenance and Extended Symbol Notes}
+\label{sec:appendix_equations}
+This appendix records the provenance and applicability of the main equations. Equation~\eqref{eq:objective} is manuscript-defined. It is not taken verbatim from any source because the paper does not optimize a generic task reward. Instead, it formalizes the contract-specific notion of full typed coverage over the active branch. The decision variable \(\pi_b\) contains only the execution order, adapters, and aggregators needed for the theorem package; it does not represent unrestricted policy learning or global search. The feasible set \(\Pi_b^{\mathrm{adm}}\) therefore depends on A1--A5 and is empty whenever merges, hidden shared state, or untyped execution are enabled.
+
+Equation~\eqref{eq:memory-update} is also manuscript-defined. Its provenance comes from two directions. The Quarks architecture context motivates preserved context, explicit artifacts, and phase-local execution state, while the contract and runtime-verification literature motivates keeping update laws explicit \citep{contracts_for_system_design,a_brief_account_of_runtime_verification,formal_methods_for_autonomous_systems}. The equation itself narrows that broad motivation into a precise append-only law. Its applicability is therefore limited to the non-merge regime. Once ledger compaction, deletion, or cross-branch overwrite is admitted, the equation no longer describes the system and Lemma~\ref{lem:memory} ceases to apply.
+
+Equation~\eqref{eq:local-pass} inherits the idea of monitor conjunction from runtime verification, but the specific symbol \(\Phi_{\mathrm{loc}}\) is introduced in this manuscript to make the assurance boundary concise. The critical point is that \(\Phi_{\mathrm{loc}}\) ranges only over observable validator outcomes. It does not quantify over inaccessible semantic properties or over external facts that no validator checks. For that reason, \eqref{eq:local-pass} is a suitable premise for \eqref{eq:restricted} only after the coverage assumptions are made explicit.
+
+Equation~\eqref{eq:restricted} is the most delicate equation in the paper because it is simultaneously positive and narrow. Its left-hand side contains three conjuncts beyond \(\Phi_{\mathrm{loc}}\): coverage, adapter, and memory discipline. Each conjunct corresponds to a real failure mode in the negative witness archive. Coverage blocks false-assurance upgrades; adapter soundness blocks type-preserving but semantically malformed transport; and memory discipline blocks silent cross-branch interference. The equation therefore states an implication that is valid exactly because the regime is narrow. Readers should not interpret it as a template for unrestricted global correctness.
+
+For convenience, Table~\ref{tab:appendix_symbols} restates the most heavily used symbols together with their domains and exclusions. The table supplements, but does not replace, the first-use definitions in the main text.
+
+\begin{table}[t]
+\caption{Extended symbol glossary for the formal regime. The table adds domain and exclusion notes that would interrupt the main exposition if repeated inline. Each entry should be read together with the first-use definition in the main manuscript, especially when the symbol refers to a manuscript-defined object rather than inherited contract notation.}
+\label{tab:appendix_symbols}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.12\linewidth}p{0.30\linewidth}p{0.46\linewidth}}
+\multicolumn{1}{c}{\bf Symbol} & \multicolumn{1}{c}{\bf Meaning} & \multicolumn{1}{c}{\bf Domain and exclusions} \\
+\hline
+\(\mathcal{G}_b\) & active workflow branch & finite DAG for one active branch; excludes cycles and merges \\
+\(\kappa_v\) & local contract & inherited contract vocabulary specialized to typed research artifacts \\
+\(\alpha_{uv}\) & edge adapter & manuscript-defined typed transport map; must preserve admissibility \\
+\(\beta_v\) & aggregator & manuscript-defined multi-input combiner; valid only for predecessor tuples in declared typed subsets \\
+\(L\) & global ledger & append-only provenance trace; no deletion or compaction in the positive regime \\
+\(W_b\) & branch memory & mutable state of the active branch only; no writes to \(W_{b'}\) for \(b' \neq b\) \\
+\(\Phi_{\mathrm{loc}}\) & local pass conjunction & conjunction of observable validator outcomes; not a semantic oracle \\
+\(\mathcal{P}_{\mathrm{typed}}\) & restricted property class & typed admissibility and provenance-only claims; excludes semantic usefulness and novelty \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+\section{Expanded Proof Structure}
+\label{sec:appendix_proofs}
+The main-text proofs are complete, but this section records the proof architecture in more detail so that the induction dependencies and failure boundaries are explicit. The proof of Theorem~\ref{thm:composition} depends on three structural facts. The first is that every predecessor of a node appears earlier in the topological order; this is the only place where acyclicity is used. The second is that every transported predecessor artifact lies in a declared typed subset, either directly or after a sound adapter. The third is that the aggregator maps the full predecessor tuple into the assumption set \(A_v\). The theorem fails immediately if any one of those facts is dropped. Without acyclicity there is no induction order. Without adapter soundness a predecessor may emit a typed value that still lies outside the successor's admissible domain. Without aggregator admissibility the successor can receive a tuple of individually compatible inputs whose combination is itself inadmissible.
+
+The inductive invariant in the proof can therefore be stated explicitly. After executing the prefix \(v_1,\ldots,v_k\), every executed node satisfies its contract, the memory remains in the positive regime, and every edge leaving the prefix transports an artifact that is already in the typed subset expected by the remaining proof steps. This stronger invariant explains why the theorem is genuinely compositional. The induction hypothesis is not merely that past nodes were correct in isolation; it is that their outputs remain usable by future nodes under the declared transport semantics.
+
+Lemma~\ref{lem:memory} uses a simpler induction because the update law has a simpler structure. Here the key observation is that branch isolation is a syntactic property of \eqref{eq:memory-update}. No term in the right-hand side can mention an inactive branch memory. This is stronger than a semantic promise that inactive branches will probably not be touched. If a future extension introduces a merge operator, the update law itself must change, and with it the applicability of the lemma.
+
+Theorem~\ref{thm:boundary} is a constructive negative result, so the proof structure is different. The proof does not rely on induction. Instead, it isolates the smallest possible witness family in which the validator alphabet is too weak for the target semantic property. The two-node construction is enough because the failure has nothing to do with graph size. It arises from a mismatch between what the validators inspect and what the claimed property requires. This construction is the assurance analogue of a classic counterexample in program logic: a local proof rule is sound only for the predicates that actually occur in the rule.
+
+Corollary~\ref{cor:restricted} then becomes almost tautological, but only because the property class is defined carefully. A weakly written corollary would fail by silently broadening \(\mathcal{P}_{\mathrm{typed}}\). The present corollary avoids that error by defining the property class after the theorem and lemma, not before them. The reader can therefore audit the inclusion relation directly: if a desired property mentions semantic novelty, reviewer acceptance, or branch-merge consistency, it is not in \(\mathcal{P}_{\mathrm{typed}}\).
+
+One additional consequence is worth stating. The contract objective \eqref{eq:objective} is not an optimization wrapper pasted onto the theorem package. It is a compact restatement of the same inductive logic. A policy is contract-optimal exactly when the theorem guarantees that every node is admissible and every validator in the declared coverage set passes. If coverage changes, the interpretation of the objective changes too. This is another reason the assurance-boundary result is necessary.
+
+\section{Counterexamples and Failure Regimes}
+\label{sec:appendix_counterexamples}
+The negative witness archive is large because the theorem package is deliberately honest about where it fails. Rather than reproduce every individual witness, we group them into four families that carry the scientific content.
+
+The first family concerns unsound transport. In these cases each predecessor node may satisfy its own guarantee set, but the adapter either maps into the wrong typed subset or fails to preserve the invariant needed by the successor. The immediate result is that Theorem~\ref{thm:composition} no longer applies. The counterexample does not require semantic subtlety; a typed mismatch is enough. This family justifies why soundness is not a cosmetic adjective in Definition~\ref{def:sound-adapter}. It is the exact point at which local admissibility can stop composing.
+
+The second family concerns inadmissible aggregation. Here every predecessor artifact can be individually well formed, yet the combined tuple can still fall outside \(A_v\). This matters operationally because research phases often combine evidence from several upstream steps. A system that validates each input independently but never validates the aggregate can appear locally sound while still violating the successor contract. The finite audit suite contains many such failures because the combinatorial space of predecessor tuples is precisely where hidden assumptions often surface.
+
+The third family concerns memory discipline. Shared mutable state, ledger-only regimes, stale replay, and merge-enabled execution all generate failures for different reasons. Shared mutation breaks branch isolation because an inactive branch can affect the active branch without an explicit transition. Ledger-only regimes preserve provenance but lose the working-copy semantics needed for local repair. Stale replay reintroduces past artifacts without preserving freshness assumptions. Merge-enabled regimes are the most important boundary case: they show that the proof package is not merely incomplete on merges, but structurally mismatched to them.
+
+\begin{figure}[t]
+\begin{center}
+\includegraphics[width=0.66\linewidth]{figures/branch_memory_regimes.pdf}
+\end{center}
+\caption{Memory-regime comparison used to interpret Lemma~\ref{lem:memory}. The figure contrasts the positive branch-local append-only setting with stale-replay, shared-mutable, and merge-enabled regimes by making visible which writes are local, which provenance events extend monotonically, and where invalid cross-branch interference appears. The panels should be read as witness classes rather than benchmark curves: any counts or interval annotations summarize the finite audit family, whereas the decisive distinction is whether the update law satisfies the structural restriction in Equation~\eqref{eq:memory-update}.}
+\label{fig:memory_appendix}
+\end{figure}
+
+The fourth family is the assurance boundary itself. \Figref{fig:assurance} gives the compact version, but the negative archive is scientifically useful because it prevents a common rhetorical slide. Once a paper has validators, traces, and explicit artifacts, it is tempting to speak as if the system is globally checked. Theorem~\ref{thm:boundary} and its witness family show why that language is misleading. The archive keeps the failure visible so that later empirical or formal extensions can be evaluated against a real baseline rather than against an erased limitation.
+
+\Figref{fig:memory_appendix} plays an analogous role for the memory lemma. It makes the valid and invalid regimes visually distinct and therefore serves as an appendix-only diagnostic figure rather than a decorative add-on. The main text already states the lemma. The figure helps readers audit why the lemma fails exactly where it does.
+
+\section{Implementation Alignment and Reproducibility}
+\label{sec:appendix_repro}
+The theorem package was supported by a proof-oriented validation stack with fixed seeds \(\{11,23,37,53,71\}\), finite audit families, and a read-only implementation-alignment pass. This section records those details because they affect interpretation even though they are not the scientific contribution.
+
+The validation program materialized three families of typed workflow fixtures: contract cases, memory cases, and assurance cases, plus a stress suite for out-of-regime diagnostics. The executable audit remained lightweight enough for a bounded local validation run: a short smoke stage checked imports, fixture generation, and report writing before the full symbolic sweep. Confidence intervals were Wilson intervals over seeded finite case families. Their interpretation must remain narrow: they summarize the stability of the generated audit family and not the logical strength of a proof. In particular, a 100\% pass rate on the positive cases in Table~\ref{tab:audit} does not strengthen Theorem~\ref{thm:composition}; it only confirms that the executable checker agrees with the stated premises on the generated family.
+
+The implementation-alignment audit was equally narrow. It read the architecture manifest, the requirements specification, the contract registry, the phase metadata, the publication-export documentation, and the validation entry points, then mapped manuscript symbols to code or document anchors when available. The resulting table, shown in Table~\ref{tab:alignment}, confirms that typed phases, validators, and export-oriented artifacts have architecture support, while the ledger split and restricted property class remain manuscript-defined. That is the correct outcome. A proof paper should not pretend that every useful formal object already lives in the codebase.
+
+\begin{table}[t]
+\caption{Implementation-alignment summary for the manuscript symbols. The table distinguishes field-level architectural evidence from narrative evidence and manuscript-defined extensions. Its purpose is to prevent overclaiming: a symbol with only narrative or manuscript support may still be a useful formal object, but it should not be described as if it were already an implemented invariant.}
+\label{tab:alignment}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.20\linewidth}p{0.16\linewidth}p{0.20\linewidth}p{0.34\linewidth}}
+\multicolumn{1}{c}{\bf Symbol} & \multicolumn{1}{c}{\bf Support} & \multicolumn{1}{c}{\bf Anchor type} & \multicolumn{1}{c}{\bf Interpretation} \\
+\hline
+typed phase contracts & field-level & document & architecture specifies phases with explicit inputs, outputs, contracts, and context scope \\
+validation payloads & field-level & code & registry exposes typed validation outputs and validator-bearing contracts \\
+phase manifests & field-level & document & phase metadata records dependencies and semantic expectations \\
+preserved context & narrative & document & architecture motivates persistent context but does not itself prove the memory lemma \\
+semantic validators & field-level & code & validators are first-class architecture elements \\
+export flow & narrative & document & documentation supports reproducible paper-oriented artifact packaging \\
+branch-local append-only ledger & manuscript-defined & manuscript & formal memory split introduced in this work \\
+\(\mathcal{P}_{\mathrm{typed}}\) & manuscript-defined & manuscript & restricted property class introduced to state the assurance corollary \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+Reproducibility of the proofs themselves is therefore two-layered. At the mathematical layer, reproducibility means that every assumption needed by the proof is written explicitly and every result has a complete proof block. At the audit layer, reproducibility means that the generated cases, seeds, counts, and negative witnesses can be replayed by the validation shell without changing the uploaded codebase. The manuscript is careful not to conflate these two meanings.
+
+\section{Extended Audit Interpretation}
+\label{sec:appendix_audit}
+The theorem-audit counts deserve one final interpretive remark. A naive reading might ask why 280 negative witnesses for contract composition coexist with a fully supported claim. The answer is that the negative witnesses are not failed proof attempts inside the theorem regime. They are deliberate tests of adjacent regimes in which a premise is removed. In fact, their abundance is evidence that the theorem boundary is meaningful. If no negative witnesses existed after premise removal, the assumptions would be suspiciously weak or redundant.
+
+The same reasoning applies to the memory and assurance results. The positive memory cases all pass because they obey the branch-local append-only law. The negative cases exist because they do not. For the assurance theorem, the broad negative result is the point, while the narrow positive corollary shows exactly how much assurance can be recovered. This asymmetry is scientifically healthy. It keeps the theorem package aligned with what validators and typed contracts can actually support.
+
+For readers concerned with broader system claims, the correct takeaway is therefore layered. The contract theorem gives a stable local-to-global statement for typed admissibility. The memory lemma gives a stable state-discipline statement for one active branch. The assurance theorem warns against inflating either result into a semantic oracle. Together they provide a foundation for research orchestration, but not a final theory of autonomous research quality.
+
+\end{document}
